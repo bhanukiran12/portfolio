@@ -125,4 +125,5 @@ h1, h2, h3, p { margin: 0; }
 .personal-start-links { list-style: none; padding: 0; margin: 18px 0 0; width: 100%; display: grid; gap: 12px; }
 .personal-start-links a { display: flex; justify-content: space-between; padding: 18px 22px; border: 1px solid #d4dace; border-radius: 8px; background: #fff; font-size: 14px; font-weight: 600; transition: background .2s; }
 .personal-start-links a:hover { background: #e7ebdf; }
-@media (max-width: 900px) { .personal-pillar-grid { grid-template-columns: repeat(2, 1fr); } @media (max-width: 620px) { .personal-pillar-grid, 
+@media (max-width: 900px) { .personal-pillar-grid { grid-template-columns: repeat(2, 1fr); } .personal-page-hero { margin-left: 28px; } }
+@media (max-width: 620px) { .personal-pillar-grid { grid-template-columns: 1fr; } .personal-pillar { min-height: auto; } .personal-page-hero { margin-left: 20px; padding-block: 48px 24px; } .personal-footer-links { gap: 14px; } }
