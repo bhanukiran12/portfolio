@@ -4,13 +4,12 @@ const INSTAGRAM_URL = 'https://www.instagram.com/bhanu.beyond/'
 const EMAIL = 'bhanukiran750@gmail.com'
 const LINKEDIN_URL = 'https://www.linkedin.com/in/bhanu-kiran-vemula/'
 const GITHUB_URL = 'https://github.com/bhanukiran12'
-const WHATSAPP_URL = `https://wa.me/917075824369?text=${encodeURIComponent("Hi Bhanu, I'd like to talk about a project.")}`
 
-type Route = 'home' | 'work' | 'start' | 'resume'
+type Route = 'home' | 'projects' | 'start' | 'resume'
 
 function getRoute(): Route {
   const path = window.location.pathname.replace(/\/+$/, '').replace(/^\/professional\.html$/, '')
-  if (path === '/work' || path === '/work-with-me') return 'work'
+  if (path === '/projects' || path === '/work' || path === '/work-with-me') return 'projects'
   if (path === '/start') return 'start'
   if (path === '/resume') return 'resume'
   return 'home'
@@ -22,14 +21,14 @@ const pageMeta: Record<Route, { title: string, description: string, path: string
     description: 'Bhanu Kiran builds with AI and thinks out loud about how to build a good life in a world run by code. Tech, philosophy and building in public.',
     path: '/',
   },
-  work: {
-    title: 'Work with me — Bhanu Beyond',
-    description: 'Websites, full-stack MVPs and AI automation by Bhanu Kiran, with clear starting prices and scope agreed before work begins.',
-    path: '/work',
+  projects: {
+    title: 'Projects — Bhanu Beyond',
+    description: 'What Bhanu Kiran has built: Schedora, a WhatsApp AI support chatbot and a lead management pipeline, with the stack and lessons behind each.',
+    path: '/projects',
   },
   start: {
     title: 'Start here — Bhanu Beyond',
-    description: 'Links from @bhanu.beyond: latest posts, what Bhanu Kiran is building, and how to work together.',
+    description: 'Links from @bhanu.beyond: latest posts, what Bhanu Kiran shares and what he is building.',
     path: '/start',
   },
   resume: {
@@ -129,14 +128,6 @@ const projects = [
   },
 ] as const
 
-const services = [
-  { title: 'Business website', price: 'From ₹25,000', scope: 'Up to five pages, responsive layout, contact form or WhatsApp link, and basic SEO. Copy and images supplied by you.' },
-  { title: 'Custom website', price: 'From ₹49,000', scope: 'Custom design, up to eight pages, CMS setup, analytics, and a lead form.' },
-  { title: 'E-commerce store', price: 'From ₹75,000', scope: 'A standard catalogue, cart, checkout, and payment integration. Inventory, shipping rules and other integrations affect the quote.' },
-  { title: 'Full-stack MVP', price: 'From ₹1.5L', scope: 'A first release for one clearly defined product or workflow. A discovery sprint is ₹15,000 and credited if you proceed.' },
-  { title: 'AI & workflow automation', price: 'From ₹35,000', scope: 'Single workflow automation from ₹35,000. A limited chatbot or RAG pilot from ₹1 lakh.' },
-] as const
-
 const experience = [
   { role: 'Team Lead Manager', company: 'NxtWave', period: 'April 2025 — Present' },
   { role: 'Associate Mentor', company: 'NIAT', period: 'December 2024 — April 2025' },
@@ -157,7 +148,7 @@ const navItems = [
   { label: 'Ideas', href: '/#ideas' },
   { label: 'Builds', href: '/#builds' },
   { label: 'About', href: '/#about' },
-  { label: 'Work with me', href: '/work' },
+  { label: 'Projects', href: '/projects' },
 ]
 
 function Header() {
@@ -184,7 +175,7 @@ function Footer() {
       <span>© {new Date().getFullYear()} Bhanu Beyond · Bhanu Kiran</span>
       <span className="personal-footer-links">
         <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram</a>
-        <a href="/work">Work with me</a>
+        <a href="/projects">Projects</a>
         <a href="/resume">Resume</a>
       </span>
       <a href="#main-content">Back to top ↑</a>
@@ -317,63 +308,43 @@ function HomePage() {
       <section id="contact" className="personal-contact personal-container" aria-labelledby="contact-title">
         <p className="personal-eyebrow">05 / SAY HELLO</p>
         <h2 id="contact-title">Let’s think out loud together.</h2>
-        <p>A question, an idea for a post or a project in mind? A DM on Instagram is the fastest way to reach me.</p>
+        <p>A question, a thought on a post or an idea worth talking about? A DM on Instagram is the fastest way to reach me.</p>
         <a className="personal-email" href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">@bhanu.beyond <span aria-hidden="true">↗</span></a>
         <div className="personal-contact-links">
           <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
           <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-          <a href="/work">Work with me →</a>
+          <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">GitHub ↗</a>
         </div>
       </section>
     </>
   )
 }
 
-function WorkPage() {
+function ProjectsPage() {
   return (
     <>
-      <section className="personal-page-hero personal-container" aria-labelledby="work-title">
-        <p className="personal-eyebrow"><span className="personal-dot" /> WORK WITH ME</p>
-        <h1 id="work-title">I build websites, software and <span>AI automation.</span></h1>
-        <p className="personal-introduction">Alongside what I share, I take on a few projects for founders, small businesses and creators. You don’t need a perfect brief: tell me the problem and what a good result looks like, and I’ll turn it into a clear scope and price before any work starts.</p>
+      <section className="personal-page-hero personal-container" aria-labelledby="projects-title">
+        <p className="personal-eyebrow"><span className="personal-dot" /> PROJECTS</p>
+        <h1 id="projects-title">Things I’ve built, and <span>what they taught me.</span></h1>
+        <p className="personal-introduction">Each project started as a question about how people work. Here’s what I built, the stack behind it and what I learned on the way.</p>
         <div className="personal-actions">
-          <a className="personal-button" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">Message me on WhatsApp <span aria-hidden="true">↗</span></a>
-          <a className="personal-text-link" href={`mailto:${EMAIL}?subject=${encodeURIComponent('Project enquiry')}`}>Email instead <span aria-hidden="true">→</span></a>
+          <a className="personal-button" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">See the code on GitHub <span aria-hidden="true">↗</span></a>
+          <a className="personal-text-link" href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Follow the builds on Instagram <span aria-hidden="true">↗</span></a>
         </div>
       </section>
 
-      <section className="personal-section personal-container personal-section--tight" aria-labelledby="services-title">
-        <div className="personal-section-heading">
-          <div><p className="personal-eyebrow">STARTING POINTS</p><h2 id="services-title">Clear prices. Scope before commitment.</h2></div>
-          <p>Starting prices for defined launch scopes. Deliverables, timeline and final price are agreed before work begins.</p>
-        </div>
-        <div className="personal-service-grid">
-          {services.map(service => (
-            <article key={service.title} className="personal-service">
-              <h3>{service.title}</h3>
-              <p className="personal-service-price">{service.price}</p>
-              <p>{service.scope}</p>
-            </article>
-          ))}
-        </div>
-        <p className="personal-service-note">Taxes where applicable, third-party subscriptions, hosting, payment fees and AI usage are billed separately.</p>
-      </section>
-
-      <section className="personal-section personal-container personal-section--tight" aria-labelledby="process-title">
-        <p className="personal-eyebrow">HOW IT WORKS</p>
-        <h2 id="process-title">Four steps, no surprises.</h2>
-        <ol className="personal-steps">
-          <li><strong>Intro.</strong> Share your idea on WhatsApp or by email.</li>
-          <li><strong>Scope.</strong> We agree goals, timeline, priorities and budget.</li>
-          <li><strong>Proposal.</strong> You get clear deliverables and milestones.</li>
-          <li><strong>Build and ship.</strong> You review working progress, then we launch.</li>
-        </ol>
-      </section>
-
-      <section className="personal-section personal-container personal-section--tight" aria-labelledby="proof-title">
-        <p className="personal-eyebrow">RECENT BUILDS</p>
-        <h2 id="proof-title">What I’ve built.</h2>
+      <section className="personal-section personal-container personal-section--tight" aria-label="Project list">
         <ProjectGrid />
+      </section>
+
+      <section className="personal-section personal-container personal-section--tight personal-now" aria-labelledby="next-title">
+        <p className="personal-eyebrow">BUILDING IN PUBLIC</p>
+        <h2 id="next-title">What I’m working on next.</h2>
+        <ul>
+          <li>Shipping Schedora, one platform for scheduling, forms and follow-ups.</li>
+          <li>Rebuilding this site in public, one change at a time.</li>
+          <li>Sharing each step, and each mistake, on <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">@bhanu.beyond</a>.</li>
+        </ul>
       </section>
     </>
   )
@@ -384,7 +355,7 @@ function StartPage() {
     { label: 'Latest posts on Instagram', href: INSTAGRAM_URL, external: true },
     { label: 'What I share and why', href: '/#ideas', external: false },
     { label: 'Schedora, my current build', href: 'https://schedora.in/', external: true },
-    { label: 'Work with me', href: '/work', external: false },
+    { label: 'Projects I’ve built', href: '/projects', external: false },
     { label: 'Email me', href: `mailto:${EMAIL}`, external: true },
   ]
   return (
@@ -484,7 +455,7 @@ function ProfessionalPortfolio() {
       {route !== 'start' && <Header />}
       <main id="main-content">
         {route === 'home' && <HomePage />}
-        {route === 'work' && <WorkPage />}
+        {route === 'projects' && <ProjectsPage />}
         {route === 'start' && <StartPage />}
         {route === 'resume' && <ResumePage />}
       </main>

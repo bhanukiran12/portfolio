@@ -3,7 +3,7 @@
 Site: https://www.bhanubeyond.com/
 Instagram: https://www.instagram.com/bhanu.beyond/
 About: engineer and creator who builds with AI and shares tech, AI and philosophy for people who build.
-Work with me (websites, MVPs, AI automation): https://www.bhanubeyond.com/work
+Projects: https://www.bhanubeyond.com/projects
 Resume: https://www.bhanubeyond.com/resume
 Location: Madhapur, Hyderabad, Telangana, India.
 Focus: full-stack development, backend systems, and AI application engineering.

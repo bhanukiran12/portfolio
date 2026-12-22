@@ -118,14 +118,6 @@ h1, h2, h3, p { margin: 0; }
 .personal-page-hero { padding-block: 80px 40px; max-width: 900px; margin-left: max(56px, calc((100% - 1200px) / 2)); }
 .personal-page-hero h1 { margin-top: 24px; font-size: clamp(38px, 4.6vw, 64px); letter-spacing: -3px; font-weight: 550; line-height: 1.1; }
 .personal-page-hero h1 > span, .personal-start h1 > span { font-family: Georgia, 'Times New Roman', serif; font-style: italic; color: #66846a; font-weight: 400; }
-.personal-service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.personal-service { border: 1px solid #dfe3d8; border-radius: 7px; padding: 26px; display: flex; flex-direction: column; gap: 12px; }
-.personal-service h3 { font-size: 18px; font-weight: 600; letter-spacing: -.3px; }
-.personal-service-price { font-size: 22px; font-weight: 550; color: #294335; letter-spacing: -.5px; }
-.personal-service p:not(.personal-service-price) { font-size: 13px; line-height: 1.8; color: #687269; }
-.personal-service-note { margin-top: 22px; font-size: 12px; color: #687269; }
-.personal-steps { margin: 28px 0 0; padding-left: 22px; display: grid; gap: 14px; font-size: 15px; color: #536056; line-height: 1.7; }
-.personal-steps strong { color: #26362f; }
 .personal-start { max-width: 520px; text-align: center; padding-block: 64px 80px; display: flex; flex-direction: column; align-items: center; gap: 14px; }
 .personal-start-portrait { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; }
 .personal-start h1 { font-size: clamp(30px, 6vw, 40px); font-weight: 550; letter-spacing: -1.6px; line-height: 1.15; }
@@ -133,5 +125,4 @@ h1, h2, h3, p { margin: 0; }
 .personal-start-links { list-style: none; padding: 0; margin: 18px 0 0; width: 100%; display: grid; gap: 12px; }
 .personal-start-links a { display: flex; justify-content: space-between; padding: 18px 22px; border: 1px solid #d4dace; border-radius: 8px; background: #fff; font-size: 14px; font-weight: 600; transition: background .2s; }
 .personal-start-links a:hover { background: #e7ebdf; }
-@media (max-width: 900px) { .personal-pillar-grid { grid-template-columns: repeat(2, 1fr); } .personal-service-grid { grid-template-columns: repeat(2, 1fr); } .personal-page-hero { margin-left: 28px; } }
-@media (max-width: 620px) { .personal-pillar-grid, .personal-service-grid { grid-template-columns: 1fr; } .personal-pillar { min-height: auto; } .personal-page-hero { margin-left: 20px; padding-block: 48px 24px; } .personal-footer-links { gap: 14px; } }
+@media (max-width: 900px) { .personal-pillar-grid { grid-template-columns: repeat(2, 1fr); } @media (max-width: 620px) { .personal-pillar-grid, 
