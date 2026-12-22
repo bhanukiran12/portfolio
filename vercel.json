@@ -13,58 +13,11 @@
       "continue": true
     },
     {
-      "src": "/robots.txt",
-      "dest": "/personal-robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "(www\\.)?bhanubeyond\\.com|bhanukiran\\.vercel\\.app"
-        }
-      ]
-    },
-    {
-      "src": "/sitemap.xml",
-      "dest": "/personal-sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "(www\\.)?bhanubeyond\\.com|bhanukiran\\.vercel\\.app"
-        }
-      ]
-    },
-    {
-      "src": "/llms.txt",
-      "dest": "/personal-llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "(www\\.)?bhanubeyond\\.com|bhanukiran\\.vercel\\.app"
-        }
-      ]
-    },
-    {
-      "src": "/favicon.svg",
-      "dest": "/personal-favicon.svg",
-      "has": [
-        {
-          "type": "host",
-          "value": "(www\\.)?bhanubeyond\\.com|bhanukiran\\.vercel\\.app"
-        }
-      ]
-    },
-    {
-      "src": "/((?!api/|assets/|images/|personal-|professional\\.html).*)",
-      "dest": "/professional.html",
-      "has": [
-        {
-          "type": "host",
-          "value": "(www\\.)?bhanubeyond\\.com|bhanukiran\\.vercel\\.app"
-        }
-      ]
-    },
-    {
-      "src": "/professional.html",
-      "dest": "/index.html",
+      "src": "/(.*)",
+      "status": 301,
+      "headers": {
+        "Location": "https://www.bhanubeyond.com/work"
+      },
       "has": [
         {
           "type": "host",
@@ -73,39 +26,27 @@
       ]
     },
     {
+      "src": "/robots.txt",
+      "dest": "/personal-robots.txt"
+    },
+    {
+      "src": "/sitemap.xml",
+      "dest": "/personal-sitemap.xml"
+    },
+    {
+      "src": "/llms.txt",
+      "dest": "/personal-llms.txt"
+    },
+    {
+      "src": "/favicon.svg",
+      "dest": "/personal-favicon.svg"
+    },
+    {
+      "src": "/((?!api/|assets/|images/|personal-|professional\\.html).*)",
+      "dest": "/professional.html"
+    },
+    {
       "handle": "filesystem"
-    },
-    {
-      "src": "/work-with-me",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/web-experiences",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/custom-software",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/ai-automation",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/insights",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/insights/(.*)",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/privacy",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/terms",
-      "dest": "/index.html"
     }
   ]
 }

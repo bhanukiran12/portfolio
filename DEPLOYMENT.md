@@ -1,6 +1,12 @@
-# Two independent sites, one repository
+# Bhanu Beyond: one site, one repository
 
-Both sites build and deploy together in the existing Vercel `portfolio` project.
+As of the Bhanu Beyond rebrand, `bhanubeyond.com` is the single public site. `bbtech.bhanubeyond.com` permanently redirects (301) to `https://www.bhanubeyond.com/work`. The old BB Technologies entry (`index.html` / `src/main.tsx`) still builds but is no longer served.
+
+The personal site routes `/`, `/work`, `/start` (Instagram link in bio) and `/resume` inside `src/professional/ProfessionalPortfolio.tsx`. Every non-asset path on every host serves `professional.html`.
+
+## Before the rebrand
+
+Both sites built and deployed together in the existing Vercel `portfolio` project.
 
 | Host | Site | Entry point |
 | --- | --- | --- |
