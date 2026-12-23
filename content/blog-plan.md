@@ -28,7 +28,7 @@ Scheduling note: the site only rebuilds when something is pushed, so a post date
 - **One clear search question per post.** Use the words people type in the title and first paragraph.
 - **Your own angle.** A real example from your work beats a generic explainer every time, and it's what Google's "helpful content" checks look for.
 - **Link posts to each other** and to `/projects`, so Google sees topic clusters.
-- **Share each post** on Instagram and LinkedIn the day it goes out; early visits and links help.
+- **Share each post** on LinkedIn the day it goes out; early visits and links help.
 - **Update winners.** Every few weeks, look in Search Console for posts getting impressions but few clicks, and improve their titles.
 
 ## 30 topics, in a suggested order

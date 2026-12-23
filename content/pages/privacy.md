@@ -1,7 +1,7 @@
 ---
-title: Privacy Policy — Bhanu Beyond
-heading: Privacy [[policy.]]
-eyebrow: PRIVACY
+title: Privacy Policy | Bhanu Beyond
+heading: Privacy policy
+eyebrow: Privacy
 description: What bhanubeyond.com collects, how Google ads and cookies work on this site, and how to change your choices.
 updated: 2026-12-23
 ---
@@ -40,7 +40,7 @@ Use **Cookie settings** at the bottom of any page to change your answer, or clea
 
 ## Links to other sites
 
-Posts link to other websites, such as Instagram, LinkedIn and GitHub. Their own privacy policies apply when you visit them.
+Posts link to other websites, such as LinkedIn and GitHub. Their own privacy policies apply when you visit them.
 
 ## Children
 

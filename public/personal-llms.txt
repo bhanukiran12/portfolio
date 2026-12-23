@@ -1,14 +1,14 @@
 # Bhanu Beyond (Vemula Bhanu Kiran)
 
 Site: https://www.bhanubeyond.com/
-Instagram: https://www.instagram.com/bhanu.beyond/
-About: engineer and creator who builds with AI and shares tech, AI and philosophy for people who build.
+Blog: https://www.bhanubeyond.com/blog
+About: engineer who builds with AI and writes about software, AI and ideas for people who build.
 Projects: https://www.bhanubeyond.com/projects
 Resume: https://www.bhanubeyond.com/resume
 Location: Madhapur, Hyderabad, Telangana, India.
 Focus: full-stack development, backend systems, and AI application engineering.
 Selected projects: Schedora (https://schedora.in/), WhatsApp AI Support Chatbot (OpenAI API, RAG, Supabase PostgreSQL, pgvector, Gallabox), and Lead Management and CRM Automation.
-Current role: Team Lead Manager, NxtWave, April 2025–Present.
+Current role: Team Lead Manager, NxtWave, April 2025 to present.
 Previous roles: Associate Mentor, NIAT, December 2024–April 2025; Frontend Development Intern, Mentorify, January–May 2024.
 Training: MERN Stack Trainee, NxtWave, January–December 2024.
 Education: B.Tech in Computer Science and Engineering, VIT-AP University, 2020–2024; CGPA 8.09/10.

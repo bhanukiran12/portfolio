@@ -2,7 +2,7 @@
 
 As of the Bhanu Beyond rebrand, `bhanubeyond.com` is the single public site. `bbtech.bhanubeyond.com` permanently redirects (301) to `https://www.bhanubeyond.com/projects`. The old BB Technologies entry (`index.html` / `src/main.tsx`) still builds but is no longer served.
 
-The personal site routes `/`, `/projects` (also reached from the old `/work` and `/work-with-me` paths), `/start` (Instagram link in bio) and `/resume` inside `src/professional/ProfessionalPortfolio.tsx`. Every non-asset path on every host serves `professional.html`.
+The personal site routes `/`, `/projects` (also reached from the old `/work` and `/work-with-me` paths), `/start` (a short page of quick links) and `/resume` inside `src/professional/ProfessionalPortfolio.tsx`. Every non-asset path on every host serves `professional.html`.
 
 ## Before the rebrand
 

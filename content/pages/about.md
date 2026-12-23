@@ -1,18 +1,18 @@
 ---
-title: About Bhanu Kiran — Bhanu Beyond
-heading: Build with AI. [[Think beyond it.]]
-eyebrow: ABOUT
-description: Bhanu Kiran is an engineer in Hyderabad who builds with AI and writes about tech, AI in plain words and philosophy for people who build.
+title: About Bhanu Kiran | Bhanu Beyond
+heading: About Bhanu Kiran
+eyebrow: About
+description: Bhanu Kiran is an engineer in Hyderabad who builds with AI and writes about software, AI in plain words and ideas for people who build.
 type: AboutPage
 ---
-I'm Bhanu Kiran (Vemula Bhanu Kiran), an engineer in Hyderabad. I build with AI and think out loud about how to build a good life in a world run by code. Bhanu Beyond is where I share that: here on this site and on Instagram at [@bhanu.beyond](https://www.instagram.com/bhanu.beyond/).
+I'm Bhanu Kiran (Vemula Bhanu Kiran), an engineer in Hyderabad. I build software with AI most days, and this site is where I write down what I learn and what I'm still trying to figure out.
 
 ## What I write about
 
-- **Building in public.** What I'm building, what broke and what I learned, shared while it happens.
-- **AI, explained for humans.** One AI idea at a time, and what it means for your work and your life.
-- **Philosophy for builders.** Old ideas from the Stoics, the Gita, Camus and Zen, applied to code, focus and burnout.
-- **Beyond the code.** The honest story from student to engineer, and the questions nobody asks in college.
+- **Building in public.** What I'm building, what broke and what I learned, written while it happens.
+- **AI in plain words.** One idea at a time, without the hype, and what it means for your work.
+- **Philosophy for builders.** The Stoics, the Gita, Camus and Zen, applied to code, focus and burnout.
+- **Careers in tech.** The road from student to engineer to team lead, and what college leaves out.
 
 ## What I do
 
@@ -20,10 +20,10 @@ I'm a Team Lead Manager at NxtWave, where I've worked since April 2025. Before t
 
 On the side I'm building [Schedora](https://schedora.in/), one platform for scheduling, forms and follow-ups. You can see my other work on the [projects page](/projects) and my full [resume](/resume).
 
-## How this blog is made
+## Corrections
 
-I write about things I've built, read or thought hard about. I use AI tools to help me draft and edit, the same way I use them to write code, and I read and approve every post before it goes live. If something here is wrong, tell me and I'll fix it.
+If something on this site is wrong, tell me and I'll fix it. The quickest way is an [email](mailto:bhanukiran750@gmail.com) with the link to the post.
 
 ## Say hello
 
-A DM on [Instagram](https://www.instagram.com/bhanu.beyond/) is the fastest way to reach me. Other ways are on the [contact page](/contact).
+Questions, ideas and disagreements are all welcome. My details are on the [contact page](/contact).

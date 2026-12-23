@@ -20,6 +20,7 @@
 //   public/blog/index.html          the blog index
 //   public/blog/<slug>.html         one page per post
 //   public/blog/feed.xml            RSS feed
+//   public/blog/latest.json         newest posts, for the homepage
 //   public/personal-sitemap.xml     site pages plus every published post
 //
 // Drafts and posts dated in the future are left out of production builds
@@ -238,7 +239,7 @@ function page({ title, description, path, type = 'website', image = DEFAULT_IMAG
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#08080a" />
+<meta name="theme-color" content="#fafaf8" />
 <title>${escapeHtml(title)}</title>
 <meta name="description" content="${escapeHtml(description)}" />
 <meta name="author" content="${AUTHOR.fullName}" />
@@ -265,29 +266,54 @@ ${extraHead}
 ${schema.map(item => `<script type="application/ld+json">${jsonLd(item)}</script>`).join('\n')}
 </head>
 <body>
-<a class="blog-skip" href="#main-content">Skip to content</a>
-<header class="blog-header">
-  <a class="blog-wordmark" href="/" aria-label="Bhanu Beyond home">bhanu<span>beyond.</span></a>
-  <nav aria-label="Main">
-    <a href="/#ideas">Ideas</a>
-    <a href="/blog" aria-current="${path.startsWith('/blog') ? 'page' : 'false'}">Blog</a>
-    <a href="/projects">Projects</a>
-    <a href="/about" aria-current="${path === '/about' ? 'page' : 'false'}">About</a>
-  </nav>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="site-brand" href="/" aria-label="Bhanu Beyond, home">Bhanu Beyond</a>
+    <nav aria-label="Main">
+      <a href="/blog"${path.startsWith('/blog') ? ' aria-current="page"' : ''}>Blog</a>
+      <a href="/projects">Projects</a>
+      <a href="/about"${path === '/about' ? ' aria-current="page"' : ''}>About</a>
+      <a href="/resume">Resume</a>
+      <a class="site-nav-contact" href="/contact"${path === '/contact' ? ' aria-current="page"' : ''}>Contact</a>
+    </nav>
+  </div>
 </header>
 <main id="main-content">
 ${body}
 </main>
-<footer class="blog-footer">
-  <span>© ${new Date().getFullYear()} Bhanu Beyond · Bhanu Kiran</span>
-  <span class="blog-footer-links">
-    <a href="https://www.instagram.com/bhanu.beyond/" target="_blank" rel="noopener noreferrer">Instagram</a>
-    <a href="/about">About</a>
-    <a href="/contact">Contact</a>
-    <a href="/privacy">Privacy</a>
-    <a href="/blog/feed.xml">RSS</a>
-    <button type="button" class="blog-consent-link" data-consent-settings>Cookie settings</button>
-  </span>
+<footer class="site-footer">
+  <div class="site-container site-footer-grid">
+    <div>
+      <a class="site-brand" href="/">Bhanu Beyond</a>
+      <p>Writing about software, AI and the ideas that help people who build things. By Bhanu Kiran, Hyderabad.</p>
+    </div>
+    <div>
+      <h2>Read</h2>
+      <a href="/blog">Blog</a>
+      <a href="/blog/feed.xml">RSS feed</a>
+      <a href="/projects">Projects</a>
+    </div>
+    <div>
+      <h2>About</h2>
+      <a href="/about">About me</a>
+      <a href="/resume">Resume</a>
+      <a href="/contact">Contact</a>
+    </div>
+    <div>
+      <h2>Elsewhere</h2>
+      <a href="https://www.linkedin.com/in/bhanu-kiran-vemula/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/bhanukiran12" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="mailto:bhanukiran750@gmail.com">Email</a>
+    </div>
+  </div>
+  <div class="site-container site-footer-base">
+    <span>© ${new Date().getFullYear()} Bhanu Kiran</span>
+    <span class="site-footer-legal">
+      <a href="/privacy">Privacy</a>
+      <button type="button" class="site-consent-link" data-consent-settings>Cookie settings</button>
+    </span>
+  </div>
 </footer>
 </body>
 </html>
@@ -299,7 +325,7 @@ const authorSchema = {
   name: AUTHOR.fullName,
   alternateName: ['Bhanu Kiran', 'Bhanu Beyond'],
   url: AUTHOR.url,
-  sameAs: ['https://www.instagram.com/bhanu.beyond/', 'https://www.linkedin.com/in/bhanu-kiran-vemula/', 'https://github.com/bhanukiran12'],
+  sameAs: ['https://www.linkedin.com/in/bhanu-kiran-vemula/', 'https://github.com/bhanukiran12'],
 }
 
 function postPage(post, related) {
@@ -344,11 +370,11 @@ function postPage(post, related) {
   const relatedHtml = related.length
     ? `<section class="blog-related" aria-labelledby="related-title"><h2 id="related-title">Keep reading</h2><ul>${related.map(item => `<li><a href="/blog/${item.slug}">${escapeHtml(item.title)}</a><span>${formatDate(item.date)}</span></li>`).join('')}</ul></section>`
     : ''
-  const body = `${post.draft ? '<p class="blog-draft-banner">Draft for review. This page is hidden from search and will not appear on the live site until it is published.</p>' : ''}
+  const body = `${post.draft ? '<p class="blog-draft-banner">Draft for review. Hidden from search, and not on the live site until it is published.</p>' : ''}
 <article class="blog-post">
   <nav class="blog-breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog">Blog</a></nav>
   <header>
-    ${post.tags.length ? `<p class="blog-eyebrow">${post.tags.map(escapeHtml).join(' · ')}</p>` : ''}
+    ${post.tags.length ? `<p class="site-kicker">${post.tags.map(escapeHtml).join(' · ')}</p>` : ''}
     <h1>${escapeHtml(post.title)}</h1>
     <p class="blog-dek">${escapeHtml(post.description)}</p>
     <p class="blog-meta">By <a href="/" rel="author">${AUTHOR.name}</a> · <time datetime="${post.date}">${formatDate(post.date)}</time> · ${post.minutes} min read</p>
@@ -360,8 +386,8 @@ ${html}
   <aside class="blog-author">
     <img src="/images/vemula-bhanu-kiran.jpg" alt="Bhanu Kiran" width="72" height="72" loading="lazy" />
     <div>
-      <p><strong>Bhanu Kiran</strong> is an engineer in Hyderabad who builds with AI and writes about tech, philosophy and building in public.</p>
-      <a href="https://www.instagram.com/bhanu.beyond/" target="_blank" rel="noopener noreferrer">Follow @bhanu.beyond ↗</a>
+      <p><strong>Bhanu Kiran</strong> is an engineer in Hyderabad. He leads a team at NxtWave, builds with AI most days and writes here about what he learns.</p>
+      <a href="/about">More about Bhanu</a>
     </div>
   </aside>
 </article>
@@ -371,7 +397,7 @@ ${relatedHtml}`
 
 function indexPage(posts) {
   const path = '/blog'
-  const title = 'Blog — Bhanu Beyond: AI, Tech and Philosophy for Builders'
+  const title = 'Blog | Bhanu Beyond: Software, AI and Ideas for Builders'
   const description = 'Essays and plain-language guides by Bhanu Kiran on AI, building software and old ideas that help people who make things. A new post most days.'
   const published = posts.filter(post => !post.draft)
   const schema = [{
@@ -396,11 +422,11 @@ function indexPage(posts) {
       <p>${escapeHtml(post.description)}</p>
     </article>
   </li>`).join('\n')}</ol>`
-    : '<p class="blog-empty">The first post is on its way.</p>'
+    : '<p class="blog-empty">The first posts are on their way.</p>'
   const body = `<section class="blog-hero">
-  <p class="blog-eyebrow"><span class="blog-dot"></span> THE BLOG</p>
-  <h1>Build with AI. <span>Think beyond it.</span></h1>
-  <p>Notes on AI in plain words, building software in public and old ideas that still help people who make things.</p>
+  <p class="site-kicker">The blog</p>
+  <h1>Notes on software, AI and the ideas behind them</h1>
+  <p>Plain-language guides to AI, notes from building software, and old ideas that still help people who make things.</p>
 </section>
 ${list}`
   return page({ title, description, path, schema, body })
@@ -461,8 +487,8 @@ function simplePage(file) {
   }]
   const body = `<article class="blog-post blog-page">
   <header>
-    <p class="blog-eyebrow"><span class="blog-dot"></span> ${escapeHtml(meta.eyebrow || slug.toUpperCase())}</p>
-    <h1>${escapeHtml(meta.heading).replace(/\[\[(.+?)\]\]/g, '<span>$1</span>')}</h1>
+    <p class="site-kicker">${escapeHtml(meta.eyebrow || slug)}</p>
+    <h1>${escapeHtml(meta.heading).replace(/\[\[(.+?)\]\]/g, '$1')}</h1>
     ${meta.updated ? `<p class="blog-meta">Last updated <time datetime="${meta.updated}">${formatDate(meta.updated)}</time></p>` : ''}
   </header>
   <div class="blog-body">
@@ -497,6 +523,10 @@ for (const post of visible) {
   writeFileSync(join(OUT_DIR, `${post.slug}.html`), postPage(post, related))
 }
 writeFileSync(join(OUT_DIR, 'feed.xml'), feed(published))
+// The homepage shows the newest posts from this file.
+writeFileSync(join(OUT_DIR, 'latest.json'), JSON.stringify(visible.slice(0, 6).map(post => ({
+  slug: post.slug, title: post.title, description: post.description, date: post.date, minutes: post.minutes, draft: post.draft,
+}))))
 
 rmSync(PAGES_OUT, { recursive: true, force: true })
 mkdirSync(PAGES_OUT, { recursive: true })

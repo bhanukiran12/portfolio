@@ -9,9 +9,9 @@ Most people treat prompt engineering like a bag of tricks. Add "act as an expert
 
 The real problem is usually upstream of the prompt. We ask vague questions because we haven't decided what we want. The model can't read the part of the thought we never finished.
 
-Here's the idea this whole post rests on: **a good prompt is just a clearly finished thought.** If you can explain the task to a smart new colleague in two minutes, you can prompt an AI well. If you can't, no magic phrase will save you.
+My view is simple: a good prompt is a finished thought. If you can explain the task to a smart new colleague in two minutes, you can prompt an AI well. If you can't, no magic phrase will save you.
 
-These are seven habits that make that easier.
+Here are seven habits that help me get there.
 
 ## 1. Decide what "done" looks like
 
@@ -69,7 +69,7 @@ The first reply is the start of a conversation, not a verdict. The best results 
 - "The second point is wrong because of X. Fix that."
 - "Which of these are you least sure about?"
 
-That last one is underrated. Models can sound confident about things they've guessed. Asking where the answer is weakest tells you where to check.
+I ask that last one a lot. Models can sound confident about things they've guessed. Asking where the answer is weakest tells you where to check.
 
 ## 7. Check what matters, yourself
 
@@ -77,11 +77,11 @@ AI is very good at producing text that *looks* right. It's less reliable at bein
 
 So match your checking to the stakes. A brainstorm needs no checking. A fact you'll repeat in public, a number in a report or code that touches real users needs a second look from you or from a source you trust.
 
-This isn't a weakness of AI so much as a reminder of who's responsible. The tool writes. You decide.
+None of this is a knock on AI. It's a reminder of who is responsible for the result, and it's you.
 
 ## Why this makes you a better thinker
 
-Here's the part I find most interesting. Every habit above is also a habit of clear thinking:
+Look at the list again. Every habit on it is also a habit of clear thinking:
 
 - Deciding what "done" looks like is setting a goal.
 - Giving context is understanding your audience.
@@ -93,7 +93,7 @@ Here's the part I find most interesting. Every habit above is also a habit of cl
 
 Old ideas point the same way. The Stoics told us to separate what we can control from what we can't. In a prompt, you control the clarity of the ask. You don't control whether the model gets everything right, so you build in the check.
 
-That's what "Build with AI, think beyond it" means to me. The tools keep getting better. The person who thinks clearly about what they want will keep getting more out of them than the person hunting for magic words.
+The tools will keep getting better. The person who knows what they want will keep getting more out of them than the person hunting for magic words.
 
 ## A prompt template you can copy
 
@@ -108,4 +108,4 @@ Avoid: [what you don't want]
 Before answering, [list your reasoning / ask me questions if anything is unclear].
 ```
 
-Fill it in once and you'll notice something: half the time, writing it makes the answer obvious before you even send it. That's the clear thinking doing its work.
+Fill it in once and you may notice that writing it down makes the answer obvious before you send anything. That's the point.
