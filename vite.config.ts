@@ -10,6 +10,9 @@ export default defineConfig({
       input: {
         business: resolve(import.meta.dirname, 'index.html'),
         professional: resolve(import.meta.dirname, 'professional.html'),
+        tools: resolve(import.meta.dirname, 'tools/index.html'),
+        toolsResume: resolve(import.meta.dirname, 'tools/resume-builder/index.html'),
+        toolsAts: resolve(import.meta.dirname, 'tools/ats-checker/index.html'),
       },
     },
   },

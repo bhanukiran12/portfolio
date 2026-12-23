@@ -14,6 +14,26 @@
     },
     {
       "src": "/robots.txt",
+      "dest": "/tools-robots.txt",
+      "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
+    },
+    {
+      "src": "/sitemap.xml",
+      "dest": "/tools-sitemap.xml",
+      "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
+    },
+    {
+      "src": "/(resume-builder|ats-checker)/?",
+      "dest": "/tools/$1/index.html",
+      "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
+    },
+    {
+      "src": "/",
+      "dest": "/tools/index.html",
+      "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
+    },
+    {
+      "src": "/robots.txt",
       "dest": "/personal-robots.txt",
       "has": [
         {
