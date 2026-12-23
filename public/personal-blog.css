@@ -1,17 +1,19 @@
 /* Bhanu Beyond: static pages built by scripts/build-blog.mjs (blog, about, contact, privacy).
    Same tokens as src/professional/ProfessionalPortfolio.css; all text colours meet WCAG AA. */
 :root {
-  --bg: #fafaf8;
-  --surface: #ffffff;
-  --soft: #f1f0eb;
-  --ink: #18181b;      /* 16.9:1 on --bg */
-  --text: #3f3f46;     /* 10:1 on --bg */
-  --muted: #52525b;    /* 7.4:1 on --bg */
-  --line: #e4e4e0;
-  --control: #8a8a85;  /* 3.3:1, borders of controls */
-  --accent: #0f5c52;   /* 7.5:1 on --bg */
-  --accent-dark: #0b4740;
-  --accent-tint: #e6f0ee;
+  /* Beige base, green accent, inky navy anchor. Contrast on the beige page: */
+  --bg: #f5f0e6;          /* page, beige */
+  --surface: #fffdf8;     /* cards, warm white */
+  --soft: #ebe3d3;        /* alternate sections, deeper beige */
+  --ink: #17253b;         /* headings and buttons, inky navy: 13.6:1 */
+  --text: #333f4e;        /* body, slate: 9.4:1 */
+  --muted: #4f5966;       /* secondary: 6.3:1, 5.6:1 on --soft */
+  --line: #ddd4c3;        /* decorative rules only */
+  --control: #857f74;     /* control borders: 3.5:1 */
+  --accent: #2f5d46;      /* green links and labels: 6.7:1, white on it 7.6:1 */
+  --accent-dark: #244a37; /* 8.8:1 */
+  --accent-tint: #e3ebdf;
+  --anchor-hover: #22344f;
   --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, 'Noto Serif', serif;
   font-family: var(--sans);
@@ -37,7 +39,7 @@ h1, h2, h3 { color: var(--ink); }
 .site-kicker { margin: 0; font-size: 13px; font-weight: 600; letter-spacing: .04em; color: var(--accent); }
 
 /* Header */
-.site-header { position: sticky; top: 0; z-index: 20; background: rgba(250, 250, 248, .92); backdrop-filter: saturate(1.2) blur(10px); border-bottom: 1px solid var(--line); }
+.site-header { position: sticky; top: 0; z-index: 20; background: rgba(245, 240, 230, .92); backdrop-filter: saturate(1.2) blur(10px); border-bottom: 1px solid var(--line); }
 .site-header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; width: min(1120px, calc(100% - 48px)); min-height: 68px; margin-inline: auto; }
 .site-brand { font-family: var(--serif); font-size: 21px; font-weight: 700; color: var(--ink); text-decoration: none; letter-spacing: -.01em; }
 .site-header nav { display: flex; align-items: center; gap: 28px; font-size: 15px; font-weight: 500; }
@@ -64,7 +66,7 @@ h1, h2, h3 { color: var(--ink); }
 .blog-draft-tag { display: inline-block; padding: 1px 8px; border-radius: 999px; background: var(--accent-tint); color: var(--accent-dark); font-weight: 600; font-size: 13px; }
 
 /* Post and simple pages */
-.blog-draft-banner { margin: 0; padding: 12px 24px; background: var(--accent-tint); border-bottom: 1px solid #cfe0dc; color: var(--accent-dark); font-weight: 600; font-size: 15px; text-align: center; }
+.blog-draft-banner { margin: 0; padding: 12px 24px; background: var(--accent-tint); border-bottom: 1px solid #c9d6c3; color: var(--accent-dark); font-weight: 600; font-size: 15px; text-align: center; }
 .blog-post, .blog-related { width: min(720px, calc(100% - 48px)); margin-inline: auto; }
 .blog-post { padding-block: 48px 32px; }
 .blog-breadcrumb { font-size: 14px; color: var(--muted); margin-bottom: 32px; }
@@ -101,7 +103,7 @@ h1, h2, h3 { color: var(--ink); }
 .blog-body blockquote { padding: 2px 0 2px 20px; border-left: 3px solid var(--accent); color: var(--ink); font-family: var(--serif); font-size: 22px; }
 .blog-body blockquote p { margin: 0; }
 .blog-body code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .86em; background: var(--soft); border-radius: 5px; padding: 2px 6px; color: var(--ink); }
-.blog-body pre { overflow-x: auto; padding: 18px 20px; background: #1f1f23; color: #f4f4f5; border-radius: 12px; font-size: 15px; line-height: 1.6; }
+.blog-body pre { overflow-x: auto; padding: 18px 20px; background: var(--ink); color: #f5f0e6; border-radius: 12px; font-size: 15px; line-height: 1.6; }
 .blog-body pre code { background: none; color: inherit; padding: 0; font-size: inherit; white-space: pre; }
 .blog-body hr { border: 0; border-top: 1px solid var(--line); margin-block: 2.2em; }
 

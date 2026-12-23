@@ -32,27 +32,27 @@ function applyMeta(route: Route) {
 const topics = [
   {
     title: 'Building in public',
-    description: 'What I am building, what broke and what I learned, written while it happens.',
+    description: 'What I am making, what went wrong, and what I learned from it.',
   },
   {
     title: 'AI in plain words',
-    description: 'One idea at a time, without the hype, and what it means for your work.',
+    description: 'How AI tools work and how to use them well, explained simply.',
   },
   {
     title: 'Philosophy for builders',
-    description: 'The Stoics, the Gita, Camus and Zen, applied to code, focus and burnout.',
+    description: 'Old ideas from thinkers like Seneca and the Gita that help with focus, stress and work.',
   },
   {
     title: 'Careers in tech',
-    description: 'The road from student to engineer to team lead, and what college leaves out.',
+    description: 'Going from college to a first job to leading a team, and what nobody tells you.',
   },
 ]
 
 const projects = [
   {
     name: 'Schedora',
-    category: 'Scheduling, forms and workflow platform',
-    description: 'Defined the product architecture and directed AI-assisted implementation, code review, and validation for a platform combining scheduling, intake forms, and automated follow-ups.',
+    category: 'Booking and forms app',
+    description: 'One place to book appointments, collect forms and send follow-up messages. I planned how it works and guided AI tools to build, check and test it.',
     technologies: ['JavaScript', 'Node.js', 'SQLite', 'PostgreSQL', 'Anthropic SDK', 'GitHub Actions'],
     href: 'https://schedora.in/',
     highlights: [
@@ -65,8 +65,8 @@ const projects = [
   },
   {
     name: 'WhatsApp AI Support Chatbot',
-    category: 'AI application engineering, retrieval-augmented generation',
-    description: 'Developed and deployed a WhatsApp support chatbot for team use, connecting OpenAI APIs with a retrieval-augmented generation workflow.',
+    category: 'Support chatbot',
+    description: 'A WhatsApp chat assistant for my team. Before it replies, it looks up our own help notes, so its answers come from our material instead of guesses.',
     technologies: ['OpenAI API', 'RAG', 'Supabase PostgreSQL', 'pgvector', 'Gallabox'],
     highlights: [
       'Retrieved relevant knowledge-base content using Supabase PostgreSQL and pgvector.',
@@ -76,8 +76,8 @@ const projects = [
   },
   {
     name: 'Lead Management and CRM Automation',
-    category: 'Full-stack development, API integrations',
-    description: 'Designed and developed a full-stack lead capture and management pipeline, moving verified lead information into downstream business workflows.',
+    category: 'Sign-up and sales pipeline',
+    description: 'A form that collects details from interested people, checks their phone number with a one-time code, and passes the checked details to the sales tools.',
     technologies: ['React.js', 'Node.js', 'REST APIs', 'Google Sheets API', 'CRM APIs'],
     highlights: [
       'Built the lead capture interface with React.js and backend processing with Node.js.',
@@ -143,7 +143,7 @@ function Footer() {
       <div className="site-container site-footer-grid">
         <div>
           <a className="site-brand" href="/">Bhanu Beyond</a>
-          <p>Writing about software, AI and the ideas that help people who build things. By Bhanu Kiran, Hyderabad.</p>
+          <p>Simple writing about software, AI and good ideas for people who build things. By Bhanu Kiran, Hyderabad.</p>
         </div>
         <div>
           <h2>Read</h2>
@@ -244,9 +244,9 @@ function HomePage() {
     <>
       <section className="hero site-container" aria-labelledby="hero-title">
         <div className="hero-copy">
-          <p className="site-kicker">Bhanu Kiran · Engineer in Hyderabad</p>
+          <p className="site-kicker">Hi, I am Bhanu Kiran</p>
           <h1 id="hero-title">Build with AI. Think beyond it.</h1>
-          <p className="hero-lead">I build software with AI every day, and I write about what I learn: how the tools work, what they get wrong, and how to stay thoughtful while the ground keeps moving.</p>
+          <p className="hero-lead">I am a software engineer in Hyderabad. I use AI tools at work every day, and here I write about what I learn in simple words: what these tools are good at, where they go wrong, and how to use them well.</p>
           <div className="hero-actions">
             <a className="button" href="/blog">Read the blog</a>
             <a className="button button--quiet" href="/projects">See my projects</a>
@@ -308,9 +308,9 @@ function HomePage() {
             <h2 id="about-title">Engineer by training, curious by habit</h2>
           </div>
           <div className="about-copy">
-            <p>I studied Computer Science at VIT-AP University and now work in EdTech in Hyderabad, where I lead a team and build with AI most days.</p>
-            <p>The more I build, the more I wonder what all this building is for. This site is where I work that out: the technical parts, the doubts, and the old ideas that help.</p>
-            <p>If you are learning to code, starting a career in tech or just trying to make sense of where AI is going, I write for you.</p>
+            <p>I studied Computer Science at VIT-AP University. Now I work at an education company in Hyderabad, where I lead a team and use AI tools most days.</p>
+            <p>The more I build, the more I ask what all this work is for. Here I write about the work, the questions, and the old ideas that help me.</p>
+            <p>If you are learning to code, starting out in tech, or just curious about AI, this is written for you.</p>
             <p className="about-links"><a className="text-link" href="/about">More about me</a><a className="text-link" href="/resume">Resume</a></p>
           </div>
         </div>
@@ -333,8 +333,8 @@ function ProjectsPage() {
     <>
       <section className="page-hero site-container" aria-labelledby="projects-title">
         <p className="site-kicker">Projects</p>
-        <h1 id="projects-title">Things I have built, and what they taught me</h1>
-        <p className="hero-lead">Each project started as a question about how people work. Here is what I built, the stack behind it and what I learned on the way.</p>
+        <h1 id="projects-title">Things I have built</h1>
+        <p className="hero-lead">Here are a few things I have built, what each one does, and the tools I used.</p>
         <div className="hero-actions">
           <a className="button" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">See the code on GitHub</a>
           <a className="button button--quiet" href="/blog">Read the blog</a>
@@ -390,7 +390,7 @@ function ResumePage() {
       <section className="page-hero site-container" aria-labelledby="resume-title">
         <p className="site-kicker">Resume</p>
         <h1 id="resume-title">Vemula Bhanu Kiran</h1>
-        <p className="hero-lead">Computer Science graduate building full-stack applications, backend systems and practical AI solutions.</p>
+        <p className="hero-lead">Computer Science graduate who builds websites, the systems behind them, and useful AI tools.</p>
         <div className="hero-actions">
           <a className="button" href={`mailto:${EMAIL}`}>Email me</a>
           <a className="button button--quiet" href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">LinkedIn</a>

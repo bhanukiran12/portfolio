@@ -239,7 +239,7 @@ function page({ title, description, path, type = 'website', image = DEFAULT_IMAG
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<meta name="theme-color" content="#fafaf8" />
+<meta name="theme-color" content="#f5f0e6" />
 <title>${escapeHtml(title)}</title>
 <meta name="description" content="${escapeHtml(description)}" />
 <meta name="author" content="${AUTHOR.fullName}" />
@@ -286,7 +286,7 @@ ${body}
   <div class="site-container site-footer-grid">
     <div>
       <a class="site-brand" href="/">Bhanu Beyond</a>
-      <p>Writing about software, AI and the ideas that help people who build things. By Bhanu Kiran, Hyderabad.</p>
+      <p>Simple writing about software, AI and good ideas for people who build things. By Bhanu Kiran, Hyderabad.</p>
     </div>
     <div>
       <h2>Read</h2>
@@ -386,7 +386,7 @@ ${html}
   <aside class="blog-author">
     <img src="/images/vemula-bhanu-kiran.jpg" alt="Bhanu Kiran" width="72" height="72" loading="lazy" />
     <div>
-      <p><strong>Bhanu Kiran</strong> is an engineer in Hyderabad. He leads a team at NxtWave, builds with AI most days and writes here about what he learns.</p>
+      <p><strong>Bhanu Kiran</strong> is an engineer in Hyderabad. He leads a team at NxtWave, uses AI tools most days and writes here about what he learns.</p>
       <a href="/about">More about Bhanu</a>
     </div>
   </aside>
@@ -425,8 +425,8 @@ function indexPage(posts) {
     : '<p class="blog-empty">The first posts are on their way.</p>'
   const body = `<section class="blog-hero">
   <p class="site-kicker">The blog</p>
-  <h1>Notes on software, AI and the ideas behind them</h1>
-  <p>Plain-language guides to AI, notes from building software, and old ideas that still help people who make things.</p>
+  <h1>Simple notes on software and AI</h1>
+  <p>Simple guides to AI tools, notes from building software, and old ideas that still help people who make things.</p>
 </section>
 ${list}`
   return page({ title, description, path, schema, body })

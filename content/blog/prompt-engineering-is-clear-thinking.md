@@ -5,9 +5,9 @@ date: 2026-12-23
 tags: [AI, Prompt engineering, Thinking]
 draft: true
 ---
-Most people treat prompt engineering like a bag of tricks. Add "act as an expert". Say "think step by step". Promise the model a tip. Some of these help a little. None of them fix the real problem.
+Most people treat prompt engineering (writing instructions for AI tools like ChatGPT) like a bag of tricks. Add "act as an expert". Say "think step by step". Promise the model a tip. Some of these help a little. None of them fix the real problem.
 
-The real problem is usually upstream of the prompt. We ask vague questions because we haven't decided what we want. The model can't read the part of the thought we never finished.
+The real problem usually starts before you write the prompt. We ask vague questions because we haven't decided what we want. The AI can't read the part of the thought we never finished.
 
 My view is simple: a good prompt is a finished thought. If you can explain the task to a smart new colleague in two minutes, you can prompt an AI well. If you can't, no magic phrase will save you.
 
@@ -38,7 +38,7 @@ Three or four sentences of context often change the answer more than any clever 
 
 If you want a certain style, show one. A single example of the tone, length or format you like is worth a paragraph of describing it.
 
-This works because describing style is hard and recognising it is easy. "Make it punchy but not salesy" means different things to different people. A sample means one thing.
+This works because describing a style is hard, but spotting it is easy. "Make it punchy but not salesy" means different things to different people. A sample means one thing.
 
 When you can, show what you *don't* want too. "Not like this" is a clear signal.
 
@@ -63,13 +63,13 @@ For anything with reasoning in it, such as comparing options, debugging or plann
 
 ## 6. Treat the first answer as a draft
 
-The first reply is the start of a conversation, not a verdict. The best results come from short follow-ups:
+The first reply is the start of a conversation, not the final answer. The best results come from short follow-ups:
 
 - "Make it half as long."
 - "The second point is wrong because of X. Fix that."
 - "Which of these are you least sure about?"
 
-I ask that last one a lot. Models can sound confident about things they've guessed. Asking where the answer is weakest tells you where to check.
+I ask that last one a lot. AI tools can sound sure about things they have guessed. Asking where the answer is weakest tells you where to check.
 
 ## 7. Check what matters, yourself
 

@@ -2,17 +2,17 @@
 title: About Bhanu Kiran | Bhanu Beyond
 heading: About Bhanu Kiran
 eyebrow: About
-description: Bhanu Kiran is an engineer in Hyderabad who builds with AI and writes about software, AI in plain words and ideas for people who build.
+description: Bhanu Kiran is a software engineer in Hyderabad who writes in simple words about AI, building software and starting a career in tech.
 type: AboutPage
 ---
-I'm Bhanu Kiran (Vemula Bhanu Kiran), an engineer in Hyderabad. I build software with AI most days, and this site is where I write down what I learn and what I'm still trying to figure out.
+I'm Bhanu Kiran (Vemula Bhanu Kiran), an engineer in Hyderabad. I use AI tools at work most days, and on this site I write down what I learn, in simple words.
 
 ## What I write about
 
-- **Building in public.** What I'm building, what broke and what I learned, written while it happens.
-- **AI in plain words.** One idea at a time, without the hype, and what it means for your work.
-- **Philosophy for builders.** The Stoics, the Gita, Camus and Zen, applied to code, focus and burnout.
-- **Careers in tech.** The road from student to engineer to team lead, and what college leaves out.
+- **Building in public.** What I'm making, what went wrong, and what I learned from it.
+- **AI in plain words.** How AI tools work and how to use them well, explained simply.
+- **Philosophy for builders.** Old ideas from thinkers like Seneca and the Gita that help with focus, stress and work.
+- **Careers in tech.** Going from college to a first job to leading a team, and what nobody tells you.
 
 ## What I do
 
@@ -26,4 +26,4 @@ If something on this site is wrong, tell me and I'll fix it. The quickest way is
 
 ## Say hello
 
-Questions, ideas and disagreements are all welcome. My details are on the [contact page](/contact).
+Questions, ideas and even disagreements are welcome. My details are on the [contact page](/contact).
