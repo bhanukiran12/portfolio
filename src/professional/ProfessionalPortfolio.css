@@ -226,3 +226,8 @@ h1, h2, h3, p { margin: 0; }
   .personal-footer { flex-wrap: wrap; gap: 14px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; } }
+
+/* Cookie settings link: shown by /personal-consent.js only once ads are switched on */
+[data-consent-settings] { display: none; }
+html.bb-consent-active .personal-consent-link { display: inline; background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; }
+.personal-footer-links { flex-wrap: wrap; }

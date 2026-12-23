@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import pageMetaData from './pageMeta.json'
 
 const INSTAGRAM_URL = 'https://www.instagram.com/bhanu.beyond/'
 const EMAIL = 'bhanukiran750@gmail.com'
@@ -15,28 +16,8 @@ function getRoute(): Route {
   return 'home'
 }
 
-const pageMeta: Record<Route, { title: string, description: string, path: string }> = {
-  home: {
-    title: 'Bhanu Beyond — Bhanu Kiran on Tech, AI and Philosophy',
-    description: 'Bhanu Kiran builds with AI and thinks out loud about how to build a good life in a world run by code. Tech, philosophy and building in public.',
-    path: '/',
-  },
-  projects: {
-    title: 'Projects — Bhanu Beyond',
-    description: 'What Bhanu Kiran has built: Schedora, a WhatsApp AI support chatbot and a lead management pipeline, with the stack and lessons behind each.',
-    path: '/projects',
-  },
-  start: {
-    title: 'Start here — Bhanu Beyond',
-    description: 'Links from @bhanu.beyond: latest posts, what Bhanu Kiran shares and what he is building.',
-    path: '/start',
-  },
-  resume: {
-    title: 'Resume — Vemula Bhanu Kiran | Bhanu Beyond',
-    description: 'Vemula Bhanu Kiran: experience, skills and education in full-stack development, backend systems and AI engineering.',
-    path: '/resume',
-  },
-}
+// Shared with scripts/seo-pages.mjs, which writes each page's title and canonical into its HTML.
+const pageMeta: Record<Route, { title: string, description: string, path: string }> = pageMetaData
 
 function applyMeta(route: Route) {
   const meta = pageMeta[route]
@@ -148,6 +129,7 @@ const navItems = [
   { label: 'Ideas', href: '/#ideas' },
   { label: 'Builds', href: '/#builds' },
   { label: 'About', href: '/#about' },
+  { label: 'Blog', href: '/blog' },
   { label: 'Projects', href: '/projects' },
 ]
 
@@ -175,8 +157,12 @@ function Footer() {
       <span>© {new Date().getFullYear()} Bhanu Beyond · Bhanu Kiran</span>
       <span className="personal-footer-links">
         <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="/blog">Blog</a>
         <a href="/projects">Projects</a>
         <a href="/resume">Resume</a>
+        <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy</a>
+        <button type="button" className="personal-consent-link" data-consent-settings>Cookie settings</button>
       </span>
       <a href="#main-content">Back to top ↑</a>
     </footer>
@@ -354,6 +340,7 @@ function StartPage() {
   const links = [
     { label: 'Latest posts on Instagram', href: INSTAGRAM_URL, external: true },
     { label: 'What I share and why', href: '/#ideas', external: false },
+    { label: 'Read the blog', href: '/blog', external: false },
     { label: 'Schedora, my current build', href: 'https://schedora.in/', external: true },
     { label: 'Projects I’ve built', href: '/projects', external: false },
     { label: 'Email me', href: `mailto:${EMAIL}`, external: true },

@@ -1,0 +1,22 @@
+{
+  "home": {
+    "title": "Bhanu Beyond — Bhanu Kiran on Tech, AI and Philosophy",
+    "description": "Bhanu Kiran builds with AI and thinks out loud about how to build a good life in a world run by code. Tech, philosophy and building in public.",
+    "path": "/"
+  },
+  "projects": {
+    "title": "Projects — Bhanu Beyond",
+    "description": "What Bhanu Kiran has built: Schedora, a WhatsApp AI support chatbot and a lead management pipeline, with the stack and lessons behind each.",
+    "path": "/projects"
+  },
+  "start": {
+    "title": "Start here — Bhanu Beyond",
+    "description": "Links from @bhanu.beyond: latest posts, what Bhanu Kiran shares and what he is building.",
+    "path": "/start"
+  },
+  "resume": {
+    "title": "Resume — Vemula Bhanu Kiran | Bhanu Beyond",
+    "description": "Vemula Bhanu Kiran: experience, skills and education in full-stack development, backend systems and AI engineering.",
+    "path": "/resume"
+  }
+}
