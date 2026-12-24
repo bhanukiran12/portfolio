@@ -3,7 +3,6 @@ title: Prompt Engineering Is Clear Thinking: 7 Habits That Work
 description: Better AI answers start before you type. Seven plain habits for writing prompts that work, and why they make you a clearer thinker too.
 date: 2026-12-23
 tags: [AI, Prompt engineering, Thinking]
-draft: true
 ---
 Most people treat prompt engineering (writing instructions for AI tools like ChatGPT) like a bag of tricks. Add "act as an expert". Say "think step by step". Promise the model a tip. Some of these help a little. None of them fix the real problem.
 
