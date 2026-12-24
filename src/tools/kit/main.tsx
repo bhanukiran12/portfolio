@@ -15,6 +15,7 @@ const writing = () => import('./writing')
 const design = () => import('./design')
 const career = () => import('./career')
 const prod = () => import('./productivity')
+const media = () => import('./media')
 
 function component(t: Tool): ComponentType {
   switch (t.kind) {
@@ -55,6 +56,11 @@ function component(t: Tool): ComponentType {
     case 'countdowns': return pick(prod, (m) => m.Countdowns)
     case 'weekly': return pick(prod, (m) => m.WeeklyPlanner)
     case 'study': return pick(prod, (m) => m.StudyPlanner)
+    case 'bg-remove': return pick(media, (m) => m.BackgroundRemover)
+    case 'ocr-image': return pick(media, (m) => () => <m.Ocr pdfMode={false} />)
+    case 'ocr-pdf': return pick(media, (m) => () => <m.Ocr pdfMode />)
+    case 'video-gif': return pick(media, (m) => m.VideoToGif)
+    case 'video-trim': return pick(media, (m) => m.VideoTrim)
     default: return () => <p>This tool is not available.</p>
   }
 }
@@ -67,6 +73,7 @@ const SAVES: Record<string, string[]> = {
   writing: ['Free, no sign-up', 'Private, nothing sent anywhere', 'Instant results'],
   design: ['Free, no sign-up', 'Download ready-to-use files', 'Private, nothing sent anywhere'],
   code: ['Free, no sign-up', 'Runs in your browser', 'Nothing leaves your device'],
+  video: ['Free, no sign-up', 'No upload, video stays on your device', 'No watermark'],
 }
 
 function Page({ tool, Tool }: { tool: Tool; Tool: ComponentType }) {

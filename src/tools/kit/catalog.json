@@ -10,6 +10,10 @@
       "label": "Image tools"
     },
     {
+      "id": "video",
+      "label": "Video tools"
+    },
+    {
       "id": "career",
       "label": "Career tools"
     },
@@ -388,6 +392,46 @@
       "name": "Image to Base64",
       "title": "Image to Base64 Converter and Decoder",
       "desc": "Turn an image into a Base64 data URL, or turn Base64 back into an image. Runs in your browser."
+    },
+    {
+      "slug": "background-remover",
+      "group": "image",
+      "kind": "bg-remove",
+      "name": "Background remover",
+      "title": "Remove Background from Photos, Free and Private",
+      "desc": "Cut the background out of a photo on your own device, then keep it transparent or add white or a colour."
+    },
+    {
+      "slug": "image-to-text",
+      "group": "image",
+      "kind": "ocr-image",
+      "name": "Image to text",
+      "title": "Image to Text (OCR), Copy Text from Photos",
+      "desc": "Copy the text out of photos and screenshots, in English and Indian languages. Runs on your device."
+    },
+    {
+      "slug": "scanned-pdf-to-text",
+      "group": "pdf",
+      "kind": "ocr-pdf",
+      "name": "Scanned PDF to text",
+      "title": "Scanned PDF to Text and Word (OCR)",
+      "desc": "Turn scanned PDF pages into text you can copy, edit or save as Word. Runs on your device."
+    },
+    {
+      "slug": "video-to-gif",
+      "group": "video",
+      "kind": "video-gif",
+      "name": "Video to GIF",
+      "title": "Video to GIF Maker, Free and Private",
+      "desc": "Turn a short part of any video into a GIF. Pick the start, length and size. Runs on your device."
+    },
+    {
+      "slug": "trim-video",
+      "group": "video",
+      "kind": "video-trim",
+      "name": "Trim and compress video",
+      "title": "Trim and Compress Video Online, No Upload",
+      "desc": "Cut a video to the part you need and make it smaller, right in your browser. Nothing is uploaded."
     }
   ]
 }
