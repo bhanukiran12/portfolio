@@ -14,116 +14,23 @@
     },
     {
       "src": "/robots.txt",
-      "dest": "/learning/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "learning\\.bhanubeyond\\.com"
-        }
-      ]
-    },
-    {
-      "src": "/sitemap.xml",
-      "dest": "/learning/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "learning\\.bhanubeyond\\.com"
-        }
-      ]
-    },
-    {
-      "src": "/favicon.svg",
-      "dest": "/learning/learn-assets/favicon.svg",
-      "has": [
-        {
-          "type": "host",
-          "value": "learning\\.bhanubeyond\\.com"
-        }
-      ]
-    },
-    {
-      "src": "/learn-assets/(.*)",
-      "dest": "/learning/learn-assets/$1",
-      "has": [
-        {
-          "type": "host",
-          "value": "learning\\.bhanubeyond\\.com"
-        }
-      ]
-    },
-    {
-      "src": "/((?:[a-z0-9-]+/)*[a-z0-9-]+)",
-      "status": 308,
-      "headers": {
-        "Location": "/$1/"
-      },
-      "has": [
-        {
-          "type": "host",
-          "value": "learning\\.bhanubeyond\\.com"
-        }
-      ]
-    },
-    {
-      "src": "/",
-      "dest": "/learning/index.html",
-      "has": [
-        {
-          "type": "host",
-          "value": "learning\\.bhanubeyond\\.com"
-        }
-      ]
-    },
-    {
-      "src": "/(.+)/",
-      "dest": "/learning/$1/index.html",
-      "has": [
-        {
-          "type": "host",
-          "value": "learning\\.bhanubeyond\\.com"
-        }
-      ]
-    },
-    {
-      "src": "/robots.txt",
       "dest": "/tools-robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "tools\\.bhanubeyond\\.com"
-        }
-      ]
+      "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
     },
     {
       "src": "/sitemap.xml",
       "dest": "/tools-sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "tools\\.bhanubeyond\\.com"
-        }
-      ]
+      "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
     },
     {
-      "src": "/(resume-builder|ats-checker|ui-templates)/?",
+      "src": "/([a-z0-9-]+)/?",
       "dest": "/tools/$1/index.html",
-      "has": [
-        {
-          "type": "host",
-          "value": "tools\\.bhanubeyond\\.com"
-        }
-      ]
+      "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
     },
     {
       "src": "/",
       "dest": "/tools/index.html",
-      "has": [
-        {
-          "type": "host",
-          "value": "tools\\.bhanubeyond\\.com"
-        }
-      ]
+      "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
     },
     {
       "src": "/(.*)",
@@ -186,29 +93,7 @@
       "dest": "/pages/$1.html"
     },
     {
-      "src": "/learning",
-      "status": 308,
-      "headers": {
-        "Location": "/learning/"
-      }
-    },
-    {
-      "src": "/learning/((?:[a-z0-9-]+/)*[a-z0-9-]+)",
-      "status": 308,
-      "headers": {
-        "Location": "/learning/$1/"
-      }
-    },
-    {
-      "src": "/learning/",
-      "dest": "/learning/index.html"
-    },
-    {
-      "src": "/learning/(.+)/",
-      "dest": "/learning/$1/index.html"
-    },
-    {
-      "src": "/((?!api/|assets/|images/|blog/|pages/|tools/|learning/|personal-|professional\\.html).*)",
+      "src": "/((?!api/|assets/|images/|blog/|pages/|tools|personal-|professional\\.html).*)",
       "dest": "/professional.html"
     },
     {

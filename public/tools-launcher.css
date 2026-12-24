@@ -43,3 +43,9 @@
 @media (max-width: 720px) {
   .site-header-inner:has(> .tools-launcher--start) > nav { margin-left: 0; }
 }
+
+/* Search box at the top of the launcher */
+.tools-launcher-search { display: grid; gap: 8px; margin-bottom: 12px; }
+.tools-launcher-search .tools-launcher-title { margin: 0; }
+.tools-launcher-search input { width: 100%; min-height: 40px; padding: 8px 12px; border: 1px solid #857f74; border-radius: 10px; background: #fff; color: #17253b; font: inherit; font-size: 15px; }
+.tools-launcher-search input:focus { outline: 3px solid #e3ebdf; border-color: #2f5d46; }
