@@ -14,7 +14,10 @@ export function ToolsLauncher({ current }: { current?: string }) {
         Tools
       </summary>
       <div className="tools-launcher-panel">
-        <p className="tools-launcher-title">Free tools</p>
+        <form className="tools-launcher-search" action="/tools/" method="get" role="search">
+          <label className="tools-launcher-title" htmlFor="tools-launcher-q">Free tools</label>
+          <input id="tools-launcher-q" name="q" type="search" placeholder="Search tools" autoComplete="off" />
+        </form>
         <ul className="tools-launcher-grid">
           {toolList.tools.map((t) => (
             <li key={t.id}>

@@ -23,7 +23,7 @@
       "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
     },
     {
-      "src": "/(resume-builder|ats-checker|ui-templates)/?",
+      "src": "/([a-z0-9-]+)/?",
       "dest": "/tools/$1/index.html",
       "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
     },
@@ -93,7 +93,7 @@
       "dest": "/pages/$1.html"
     },
     {
-      "src": "/((?!api/|assets/|images/|blog/|pages/|tools/|personal-|professional\\.html).*)",
+      "src": "/((?!api/|assets/|images/|blog/|pages/|tools|personal-|professional\\.html).*)",
       "dest": "/professional.html"
     },
     {
