@@ -42,6 +42,8 @@ button { cursor: pointer; }
 /* Header and footer */
 .t-header { background: rgba(245, 240, 230, .94); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 20; backdrop-filter: blur(8px); }
 .t-header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 64px; }
+.t-header-inner .t-nav { margin-left: auto; }
+@media (max-width: 720px) { .t-header-inner .t-nav { display: none; } .t-header-inner .tools-launcher { margin-left: auto; } }
 .t-brand { font-family: var(--serif); font-size: 20px; font-weight: 700; color: var(--ink); text-decoration: none; }
 .t-brand span { color: var(--accent); font-weight: 600; }
 .t-nav { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; font-weight: 500; }

@@ -1,0 +1,24 @@
+{
+  "_note": "Tools shown in the Tools launcher on bhanubeyond.com and the tools pages. Read by src/tools/shared/ToolsLauncher.tsx and scripts/build-blog.mjs.",
+  "allTools": { "label": "All tools", "href": "/tools/" },
+  "tools": [
+    {
+      "id": "resume",
+      "label": "Resume builder",
+      "href": "/tools/resume-builder/",
+      "icon": "M7 3h7l4 4v14H7z M14 3v4h4 M10 11h5 M10 14h5 M10 17h3"
+    },
+    {
+      "id": "ats",
+      "label": "ATS checker",
+      "href": "/tools/ats-checker/",
+      "icon": "M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z M8 12.5l2.5 2.5L16 9.5"
+    },
+    {
+      "id": "templates",
+      "label": "UI templates",
+      "href": "/tools/ui-templates/",
+      "icon": "M3 4h18v16H3z M3 9h18 M9 9v11"
+    }
+  ]
+}

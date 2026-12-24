@@ -1,13 +1,14 @@
 import type { ReactNode } from 'react'
 import './tools.css'
+import { ToolsLauncher } from './ToolsLauncher'
 
-type Page = 'home' | 'resume' | 'ats'
+type Page = 'home' | 'resume' | 'ats' | 'templates'
 
 // Links are relative so the same build works at tools.bhanubeyond.com/ and at /tools/ on previews.
 function hrefFor(target: Page, current: Page): string {
   const fromRoot = current === 'home'
   if (target === 'home') return fromRoot ? './' : '../'
-  const slug = target === 'resume' ? 'resume-builder/' : 'ats-checker/'
+  const slug = target === 'resume' ? 'resume-builder/' : target === 'ats' ? 'ats-checker/' : 'ui-templates/'
   return fromRoot ? slug : `../${slug}`
 }
 
@@ -29,6 +30,7 @@ export function Layout({ page, children }: { page: Page; children: ReactNode }) 
     { id: 'home', label: 'All tools' },
     { id: 'resume', label: 'Resume builder' },
     { id: 'ats', label: 'ATS checker' },
+    { id: 'templates', label: 'UI templates' },
   ]
   return (
     <>
@@ -45,6 +47,7 @@ export function Layout({ page, children }: { page: Page; children: ReactNode }) 
               </a>
             ))}
           </nav>
+          <ToolsLauncher current={page === 'home' ? undefined : page} />
         </div>
       </header>
       <main id="main">{children}</main>

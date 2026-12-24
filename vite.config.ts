@@ -13,6 +13,7 @@ export default defineConfig({
         tools: resolve(import.meta.dirname, 'tools/index.html'),
         toolsResume: resolve(import.meta.dirname, 'tools/resume-builder/index.html'),
         toolsAts: resolve(import.meta.dirname, 'tools/ats-checker/index.html'),
+        toolsTemplates: resolve(import.meta.dirname, 'tools/ui-templates/index.html'),
       },
     },
   },

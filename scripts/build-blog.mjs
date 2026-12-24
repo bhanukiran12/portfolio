@@ -250,6 +250,8 @@ ${noindex ? '<meta name="robots" content="noindex, nofollow" />' : '<meta name="
 <link rel="stylesheet" href="/personal-blog.css" />
 ${googleHeadTags()}
 <script src="/personal-consent.js" defer></script>
+<link rel="stylesheet" href="/tools-launcher.css" />
+<script src="/tools-launcher.js" defer></script>
 <meta property="og:type" content="${type}" />
 <meta property="og:site_name" content="${SITE_NAME}" />
 <meta property="og:url" content="${url}" />
@@ -277,6 +279,7 @@ ${schema.map(item => `<script type="application/ld+json">${jsonLd(item)}</script
       <a href="/resume">Resume</a>
       <a class="site-nav-contact" href="/contact"${path === '/contact' ? ' aria-current="page"' : ''}>Contact</a>
     </nav>
+    ${toolsLauncherHtml()}
   </div>
 </header>
 <main id="main-content">
@@ -543,3 +546,11 @@ else rmSync(ADS_TXT, { force: true })
 writeFileSync(SITEMAP, sitemap(published))
 
 console.log(`[blog] ${IS_PRODUCTION ? 'production' : 'preview'} build: ${visible.length} post page(s), ${published.length} published, ${all.length - published.length} draft or scheduled; ${pageFiles.length} site page(s); AdSense ${CONFIG.publisher ? 'on' : 'off'}.`)
+
+// The Tools launcher in the header, same markup as src/tools/shared/ToolsLauncher.tsx.
+function toolsLauncherHtml() {
+  const list = JSON.parse(readFileSync(join(ROOT, 'src', 'tools', 'shared', 'tool-list.json'), 'utf8'))
+  const dots = '<i></i>'.repeat(9)
+  const items = list.tools.map(t => `<li><a href="${escapeHtml(t.href)}"><span class="tools-launcher-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="${escapeHtml(t.icon)}"/></svg></span>${escapeHtml(t.label)}</a></li>`).join('')
+  return `<details class="tools-launcher tools-launcher--start"><summary><span class="tools-launcher-dots" aria-hidden="true">${dots}</span>Tools</summary><div class="tools-launcher-panel"><p class="tools-launcher-title">Free tools</p><ul class="tools-launcher-grid">${items}</ul><a class="tools-launcher-all" href="${escapeHtml(list.allTools.href)}">${escapeHtml(list.allTools.label)}</a></div></details>`
+}

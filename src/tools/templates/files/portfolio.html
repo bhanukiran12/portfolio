@@ -1,0 +1,80 @@
+<!doctype html>
+<!-- Portfolio template by Bhanu Beyond Tools (tools.bhanubeyond.com). Free to use in personal and commercial projects. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Your Name | Designer and developer</title>
+<style>
+  :root {
+    --accent: #9a3412;
+    --on-accent: #ffffff;
+    --bg: #f7f4ef;
+    --surface: #ffffff;
+    --ink: #1c1917;
+    --text: #44403c;
+    --muted: #57534e;
+    --line: #e7e2da;
+    --serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+    --sans: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); line-height: 1.65; }
+  a { color: var(--ink); }
+  .wrap { width: min(1040px, calc(100% - 40px)); margin-inline: auto; }
+  header .wrap { display: flex; justify-content: space-between; align-items: center; min-height: 72px; }
+  .name { font-family: var(--serif); font-size: 22px; font-weight: 700; color: var(--ink); text-decoration: none; }
+  header nav { display: flex; gap: 22px; font-size: 15px; }
+  header nav a { text-decoration: none; color: var(--text); }
+  .intro { padding: 72px 0 56px; max-width: 760px; }
+  .intro h1 { margin: 0; font-family: var(--serif); font-weight: 600; font-size: clamp(36px, 5vw, 56px); line-height: 1.1; color: var(--ink); letter-spacing: -.02em; }
+  .intro h1 em { font-style: normal; color: var(--accent); }
+  .intro p { margin: 18px 0 0; font-size: 19px; max-width: 58ch; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; padding: 0; list-style: none; }
+  .tags li { padding: 4px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: 14px; }
+  h2 { margin: 0 0 24px; font-family: var(--serif); font-size: 30px; color: var(--ink); font-weight: 600; }
+  section { padding: 48px 0; }
+  .work { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; }
+  .project { text-decoration: none; color: inherit; display: block; }
+  .thumb { aspect-ratio: 4 / 3; border-radius: 16px; border: 1px solid var(--line); display: grid; place-items: center; font-family: var(--serif); font-size: 28px; color: var(--ink); }
+  .t1 { background: #e9dfcf; } .t2 { background: #dfe6dc; } .t3 { background: #dde3ec; } .t4 { background: #efdcd5; }
+  .project h3 { margin: 14px 0 2px; font-size: 18px; color: var(--ink); }
+  .project p { margin: 0; color: var(--muted); font-size: 15px; }
+  .project:hover h3 { text-decoration: underline; text-underline-offset: 4px; }
+  .about { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .facts { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 20px; font-size: 15px; }
+  .facts dt { font-weight: 600; color: var(--ink); }
+  .facts dd { margin: 0; }
+  .contact { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 40px; text-align: center; }
+  .contact p { margin: 0 0 20px; font-size: 18px; }
+  .btn { display: inline-block; padding: 12px 22px; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; }
+  footer { padding: 32px 0 48px; font-size: 14px; color: var(--muted); }
+  @media (max-width: 760px) { .work, .about { grid-template-columns: 1fr; } header nav { gap: 14px; } }
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="name" href="#">Your Name</a><nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<main class="wrap">
+  <section class="intro">
+    <h1>I design and build <em>calm, useful</em> websites.</h1>
+    <p>Designer and front-end developer in Hyderabad. I help small teams turn rough ideas into sites that load fast and read well.</p>
+    <ul class="tags"><li>Web design</li><li>React</li><li>Design systems</li><li>Accessibility</li></ul>
+  </section>
+  <section id="work">
+    <h2>Selected work</h2>
+    <div class="work">
+      <a class="project" href="#"><div class="thumb t1">Project one</div><h3>Booking site for a dental clinic</h3><p>Design and build, 2026</p></a>
+      <a class="project" href="#"><div class="thumb t2">Project two</div><h3>Dashboard for a logistics startup</h3><p>Product design, 2025</p></a>
+      <a class="project" href="#"><div class="thumb t3">Project three</div><h3>Brand and site for a café</h3><p>Brand and web, 2025</p></a>
+      <a class="project" href="#"><div class="thumb t4">Project four</div><h3>Design system for a fintech app</h3><p>Design system, 2024</p></a>
+    </div>
+  </section>
+  <section id="about" class="about">
+    <div><h2>About</h2><p>Write two or three short paragraphs about how you work, what you care about and the kind of projects you enjoy. Keep it friendly and specific.</p></div>
+    <dl class="facts"><dt>Based in</dt><dd>Hyderabad, India</dd><dt>Experience</dt><dd>5 years</dd><dt>Tools</dt><dd>Figma, React, Webflow</dd><dt>Available</dt><dd>From February</dd></dl>
+  </section>
+  <section id="contact"><div class="contact"><h2>Have a project in mind?</h2><p>Tell me a little about it and I will reply within two days.</p><a class="btn" href="mailto:you@example.com">Email me</a></div></section>
+</main>
+<footer class="wrap">© Your Name. Built with care.</footer>
+</body>
+</html>

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import pageMetaData from './pageMeta.json'
+import { ToolsLauncher } from '../tools/shared/ToolsLauncher'
 
 const EMAIL = 'bhanukiran750@gmail.com'
 const LINKEDIN_URL = 'https://www.linkedin.com/in/bhanu-kiran-vemula/'
@@ -132,6 +133,7 @@ function Header({ route }: { route: Route }) {
           ))}
           <a className="site-nav-contact" href="/contact">Contact</a>
         </nav>
+        <ToolsLauncher />
       </div>
     </header>
   )
