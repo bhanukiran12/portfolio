@@ -1,6 +1,9 @@
 {
   "_note": "Tools shown in the Tools launcher on bhanubeyond.com and the tools pages. Read by src/tools/shared/ToolsLauncher.tsx and scripts/build-blog.mjs.",
-  "allTools": { "label": "All tools", "href": "/tools/" },
+  "allTools": {
+    "label": "All tools",
+    "href": "/tools/"
+  },
   "tools": [
     {
       "id": "resume",
@@ -19,6 +22,12 @@
       "label": "UI templates",
       "href": "/tools/ui-templates/",
       "icon": "M3 4h18v16H3z M3 9h18 M9 9v11"
+    },
+    {
+      "id": "learning",
+      "label": "Free courses",
+      "href": "/learning/",
+      "icon": "M4 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4z M20 5h-6 M20 5v13h-6"
     }
   ]
 }

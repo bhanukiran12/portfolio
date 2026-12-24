@@ -1,0 +1,45 @@
+{
+  "id": "cloud-aws",
+  "order": 5,
+  "title": "Cloud computing with AWS",
+  "shortTitle": "Cloud with AWS",
+  "icon": "M7 18h10a4 4 0 0 0 .5-7.97A6 6 0 0 0 6.1 9.2 4.5 4.5 0 0 0 7 18z",
+  "short": "Cloud from zero: regions, storage with S3, permissions with IAM, servers, containers, serverless, networking and cost, with how Netflix and others run on AWS.",
+  "description": "Learn the cloud the way companies actually use it. Start with where the cloud physically lives and who is responsible for what, then storage and permissions, then compute, networks, databases and running real systems safely and cheaply.",
+  "audience": "Students and developers who have deployed nothing or only a hobby app, through to people preparing for an AWS associate certification.",
+  "why": "AWS and Azure are each mentioned in close to a fifth of Indian tech job postings (PrepNPlaced, Oct 2026), and nearly every backend runs on a cloud.",
+  "facts": ["AWS examples", "Free-tier friendly"],
+  "levels": [
+    {
+      "level": "beginner",
+      "title": "Cloud basics",
+      "lessons": [
+        { "slug": "what-is-cloud", "title": "What cloud computing is", "summary": "Regions, availability zones, the main service types, and the shared responsibility model." },
+        { "slug": "s3-storage", "title": "Cloud storage with S3", "summary": "Buckets and objects, storage classes, durability, and keeping files private." },
+        { "slug": "iam-permissions", "title": "Permissions with IAM", "summary": "Users, roles and policies, least privilege, and how AWS decides allow or deny." },
+        { "slug": "ec2-compute", "title": "Servers with EC2", "summary": "Instances, images, security groups and choosing a size." }
+      ]
+    },
+    {
+      "level": "intermediate",
+      "title": "Building on AWS",
+      "lessons": [
+        { "slug": "vpc-networking", "title": "Networking with VPC", "summary": "Subnets, route tables, public and private, and how traffic gets in and out." },
+        { "slug": "databases-on-aws", "title": "Databases: RDS and DynamoDB", "summary": "Managed SQL versus key-value at any scale." },
+        { "slug": "serverless", "title": "Serverless with Lambda", "summary": "Functions that run on events, and when they cost less than servers." },
+        { "slug": "containers", "title": "Containers: ECS, EKS and Fargate", "summary": "Package once, run anywhere, and let AWS place the containers." },
+        { "slug": "infrastructure-as-code", "title": "Infrastructure as code", "summary": "CloudFormation, CDK and Terraform: your whole setup in version control." }
+      ]
+    },
+    {
+      "level": "advanced",
+      "title": "Running real systems",
+      "lessons": [
+        { "slug": "high-availability", "title": "High availability and disaster recovery", "summary": "Multi-zone and multi-region designs, backups and recovery targets." },
+        { "slug": "cloud-security", "title": "Cloud security in depth", "summary": "KMS encryption, logging with CloudTrail, guardrails across accounts." },
+        { "slug": "cost-optimisation", "title": "Cost optimisation", "summary": "Right-sizing, savings plans, spot instances and storage lifecycle rules." },
+        { "slug": "netflix-on-aws", "title": "Case study: Netflix on AWS", "summary": "A seven-year migration, many regions, and testing failure on purpose." }
+      ]
+    }
+  ]
+}

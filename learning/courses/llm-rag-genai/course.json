@@ -1,0 +1,43 @@
+{
+  "id": "llm-rag-genai",
+  "order": 3,
+  "title": "LLMs, RAG and generative AI",
+  "shortTitle": "LLMs and RAG",
+  "icon": "M12 3l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z",
+  "short": "How large language models work, how to steer them, RAG over your own documents, fine-tuning, building real bots and agents, and where GenAI is heading.",
+  "description": "Start with the one loop every LLM runs, next-token prediction, and build up to production bots with memory, tools, guardrails and evaluation. One running example: a student-support bot for an online course.",
+  "audience": "Developers and students who use ChatGPT, Claude or Gemini and want to build with them. Python helps for the code parts.",
+  "why": "AI engineering tops LinkedIn's 2026 list of fastest-growing skills, and RAG and LLM app building are the skills named most often for AI engineer roles.",
+  "credit": "Lessons 1 to 6 come from Bhanu's LLM, RAG and GenAI study notes. Facts are checked against the original research papers linked on each lesson.",
+  "facts": ["Paper-backed", "Animated diagrams"],
+  "levels": [
+    {
+      "level": "beginner",
+      "title": "How LLMs think",
+      "lessons": [
+        { "slug": "how-llms-work", "title": "How an LLM works", "summary": "Tokens, next-token prediction, attention and temperature." },
+        { "slug": "prompts-and-context", "title": "Steering it: prompts and context", "summary": "System prompts, examples, step-by-step thinking and structured output." }
+      ]
+    },
+    {
+      "level": "intermediate",
+      "title": "Building with LLMs",
+      "lessons": [
+        { "slug": "rag", "title": "RAG: answers from your own documents", "summary": "Chunk, embed, search, then answer with citations." },
+        { "slug": "fine-tuning", "title": "Fine-tuning: changing the model itself", "summary": "When to fine-tune, supervised fine-tuning and LoRA." },
+        { "slug": "llm-bots", "title": "Building LLM bots and agents", "summary": "Memory, tools, guardrails, logs, and the think-act-observe loop." }
+      ]
+    },
+    {
+      "level": "advanced",
+      "title": "Production and the frontier",
+      "lessons": [
+        { "slug": "genai-today", "title": "GenAI today (December 2026)", "summary": "Text, image, video and voice models, open versus closed, and the shift to agents." },
+        { "slug": "evaluating-llm-apps", "title": "Evaluating LLM apps", "summary": "Test sets, LLM-as-judge, and catching regressions before users do." },
+        { "slug": "vector-search-deep-dive", "title": "Vector search in depth", "summary": "Embeddings, approximate nearest neighbour indexes and hybrid search." },
+        { "slug": "agents-and-mcp", "title": "Agents and MCP", "summary": "Tool calling, planning, and the Model Context Protocol." },
+        { "slug": "securing-llm-apps", "title": "Securing LLM apps", "summary": "Prompt injection, data leaks and the OWASP list for LLM applications." }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "system-design",
+  "order": 2,
+  "title": "System design",
+  "shortTitle": "System design",
+  "icon": "M3 4h6v5H3z M15 4h6v5h-6z M9 15h6v5H9z M6 9v3h12V9 M12 12v3",
+  "short": "How big apps stay fast and online: load balancing, caching, databases, queues and sharding, then real case studies like WhatsApp and Netflix.",
+  "description": "One idea per lesson, with one running example: Schedora, a booking app getting a sudden traffic spike. Each lesson has an animated diagram, the trade-offs, what famous companies have said about doing it at their scale, and one practice question with its answer.",
+  "audience": "Developers who have built a small web app and want to design bigger ones, and anyone preparing for a system design interview round.",
+  "why": "System design rounds are standard for mid-level and senior roles, and senior roles are about half of all tech postings in India (PrepNPlaced, Oct 2026).",
+  "credit": "Lessons 1 to 8 come from Bhanu's system design study notes. Company examples are simplified from those companies' public engineering posts and talks.",
+  "facts": ["Animated diagrams", "Real company case studies"],
+  "levels": [
+    {
+      "level": "beginner",
+      "title": "One server to many",
+      "intro": "What happens when a small app suddenly gets popular, and the first four tools for keeping it up.",
+      "lessons": [
+        { "slug": "one-server-limits", "title": "When one server isn't enough", "summary": "Scale up or scale out, and why scaling out needs a shared database." },
+        { "slug": "load-balancing", "title": "Load balancing", "summary": "One address for visitors, many servers behind it, and health checks that skip broken ones." },
+        { "slug": "caching", "title": "Caching", "summary": "Keep recent answers somewhere faster, and decide when a copy is too old." },
+        { "slug": "databases-and-indexes", "title": "Databases and indexes", "summary": "Move from a file to a shared database, use transactions, and add the right indexes." }
+      ]
+    },
+    {
+      "level": "intermediate",
+      "title": "Growing past one database",
+      "intro": "Copies, background work and splitting data, then putting it all together.",
+      "lessons": [
+        { "slug": "replication", "title": "Replication", "summary": "A primary for writes, replicas for reads, and the lag in between." },
+        { "slug": "queues-and-async", "title": "Queues and async work", "summary": "Reply now, finish slow work in the background, and retry safely." },
+        { "slug": "sharding", "title": "Sharding", "summary": "Split data across databases by a key, and avoid hot shards." },
+        { "slug": "design-end-to-end", "title": "Design Schedora end to end", "summary": "Every idea in one diagram, and a recipe for any design question." },
+        { "slug": "cdns", "title": "CDNs and edge caching", "summary": "Serve files from near each visitor, and what Netflix does inside internet providers." },
+        { "slug": "rate-limiting", "title": "Rate limiting", "summary": "Token buckets and sliding windows to stop one user from flooding everyone else." },
+        { "slug": "consistent-hashing", "title": "Consistent hashing", "summary": "Add or remove a cache server without moving almost every key." }
+      ]
+    },
+    {
+      "level": "advanced",
+      "title": "Distributed systems and real architectures",
+      "intro": "The theory behind large systems, and how famous products put it together.",
+      "lessons": [
+        { "slug": "whatsapp-case-study", "title": "Case study: how WhatsApp delivers a message", "summary": "Long-lived connections, store and forward, the ticks, and end-to-end encryption." },
+        { "slug": "cap-and-consistency", "title": "CAP and consistency models", "summary": "Strong, eventual and read-your-writes consistency, and what you give up for each." },
+        { "slug": "consensus", "title": "Distributed consensus", "summary": "How Raft elects a leader and keeps copies in agreement when machines fail." },
+        { "slug": "event-driven-design", "title": "Event-driven design", "summary": "Kafka-style logs, publish and subscribe, and exactly-once myths." },
+        { "slug": "observability", "title": "Observability", "summary": "Logs, metrics and traces, and alerting on what users feel." },
+        { "slug": "netflix-case-study", "title": "Case study: Netflix streaming", "summary": "Open Connect, microservices on AWS and testing failure on purpose." },
+        { "slug": "uber-case-study", "title": "Case study: Uber matching", "summary": "Location updates every few seconds and a hexagon grid for finding nearby drivers." }
+      ]
+    }
+  ]
+}

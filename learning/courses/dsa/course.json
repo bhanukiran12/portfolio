@@ -1,0 +1,92 @@
+{
+  "id": "dsa",
+  "order": 1,
+  "title": "Data structures and algorithms",
+  "shortTitle": "DSA",
+  "icon": "M4 6h4v4H4z M10 6h4v4h-4z M16 6h4v4h-4z M6 10v4 M12 10v4 M6 14h12v4H6z",
+  "short": "Every coding-interview pattern, from arrays and hashing to graphs, dynamic programming and segment trees, with animations that run the real code.",
+  "description": "Start with the basics, then learn one pattern per lesson until you can handle the very hard questions product companies ask. Each pattern comes with an animation of the real algorithm: step through it, change the input, and watch the code line light up as it runs.",
+  "audience": "Students and working developers getting ready for coding interviews. Beginner lessons assume you can write a loop in Python. The advanced level assumes 100 or more solved problems.",
+  "why": "Coding rounds at product companies are still built on these patterns. Software engineering is the largest share of tech job postings in India (PrepNPlaced, Oct 2026).",
+  "credit": "Lesson order and practice lists follow Bhanu's 12-week roadmap. Full chapters are written in the DSA study channel and added here as they are finished.",
+  "facts": ["Python and C++", "33 animations"],
+  "levels": [
+    {
+      "level": "beginner",
+      "title": "Foundations",
+      "intro": "The tools every pattern is built from. If you have solved a few dozen problems already, skim these and move on.",
+      "lessons": [
+        { "slug": "big-o", "title": "Big-O and reading the constraints", "summary": "How fast code grows, and how the input size tells you which approach will pass." },
+        { "slug": "arrays-and-strings", "title": "Arrays and strings", "summary": "Indexing, in-place edits, and the costs of slicing and joining." },
+        { "slug": "hash-maps", "title": "Hash maps and sets", "summary": "Trade memory for speed: remember what you have seen so a second loop is not needed.", "viz": ["two-sum"], "practice": ["Two Sum", "Valid Anagram", "Group Anagrams"] },
+        { "slug": "stacks-and-queues", "title": "Stacks and queues", "summary": "Last in, first out versus first in, first out, and the problems each one fits.", "viz": ["valid-parentheses"], "practice": ["Valid Parentheses", "Min Stack", "Implement Queue using Stacks"] },
+        { "slug": "recursion", "title": "Recursion", "summary": "Solve a problem by solving a smaller copy of it, and how the call stack keeps track." },
+        { "slug": "sorting", "title": "Sorting", "summary": "Merge sort, quick sort, and when sorting first makes a problem easy." },
+        { "slug": "binary-search", "title": "Binary search", "summary": "Halve the search space each step, and write bounds that never go off by one.", "viz": ["binary-search"], "practice": ["Binary Search", "Search Insert Position", "First Bad Version"] },
+        { "slug": "linked-lists", "title": "Linked lists", "summary": "Nodes and pointers, dummy heads, and why a list beats an array for some jobs." }
+      ]
+    },
+    {
+      "level": "intermediate",
+      "title": "Core patterns",
+      "intro": "The patterns behind most medium questions. Learn to recognise each one from the wording of a problem.",
+      "lessons": [
+        { "slug": "two-pointers", "title": "Two pointers", "summary": "Move two indexes toward each other to replace a nested loop.", "viz": ["two-pointers"], "practice": ["3Sum", "Trapping Rain Water", "Sort Colors", "Container With Most Water"] },
+        { "slug": "fast-and-slow-pointers", "title": "Fast and slow pointers", "summary": "Two speeds through a list: find loops, middles and repeated values in O(1) memory.", "viz": ["fast-slow"], "practice": ["Linked List Cycle II", "Reorder List", "Find the Duplicate Number"] },
+        { "slug": "sliding-window", "title": "Sliding window", "summary": "Grow and shrink a window over an array or string, including the \"exactly k\" trick.", "viz": ["sliding-window"], "practice": ["Permutation in String", "Longest Repeating Character Replacement", "Minimum Window Substring", "Subarrays with K Different Integers"] },
+        { "slug": "prefix-sums", "title": "Prefix sums", "summary": "Answer any range-sum question in O(1), and count subarrays with a hash map.", "viz": ["prefix-sums"], "practice": ["Subarray Sum Equals K", "Car Pooling", "Continuous Subarray Sum"] },
+        { "slug": "hashing", "title": "Hashing patterns", "summary": "Sets and maps for runs, groups and duplicates, in linear time.", "viz": ["hashing"], "practice": ["Longest Consecutive Sequence", "Group Anagrams", "Copy List with Random Pointer"] },
+        { "slug": "binary-search-on-the-answer", "title": "Binary search on the answer", "summary": "When the answer is a number and \"does x work?\" is easy to check, search the answer itself.", "viz": ["binary-search-answer"], "practice": ["Search in Rotated Sorted Array", "Find Minimum in Rotated Sorted Array", "Koko Eating Bananas", "Split Array Largest Sum"] },
+        { "slug": "intervals", "title": "Intervals and merging", "summary": "Sort by start, then sweep: merge, insert and count overlaps.", "viz": ["intervals"], "practice": ["Merge Intervals", "Insert Interval", "Non-overlapping Intervals"] },
+        { "slug": "cyclic-sort", "title": "Cyclic sort", "summary": "Values from 1 to n each have a home index: put them there, then find what is missing.", "viz": ["cyclic-sort"], "practice": ["First Missing Positive", "Find All Duplicates in an Array", "Missing Number"] },
+        { "slug": "linked-list-reversal", "title": "Linked list reversal", "summary": "Flip arrows in place, for the whole list or one piece of it.", "viz": ["linked-list-reversal"], "practice": ["Reverse Linked List II", "Reverse Nodes in k-Group", "Palindrome Linked List"] },
+        { "slug": "tree-bfs", "title": "Tree BFS", "summary": "Walk a tree level by level with a queue.", "viz": ["tree-bfs"], "practice": ["Binary Tree Right Side View", "Binary Tree Zigzag Level Order Traversal", "Minimum Depth of Binary Tree"] },
+        { "slug": "tree-dfs", "title": "Tree DFS", "summary": "Pass values down or return them up: diameters, path sums and ancestors.", "viz": ["tree-dfs"], "practice": ["Diameter of Binary Tree", "Binary Tree Maximum Path Sum", "Lowest Common Ancestor of a Binary Tree", "Path Sum III"] },
+        { "slug": "backtracking", "title": "Backtracking", "summary": "Choose, explore, undo: subsets, permutations and puzzles.", "viz": ["backtracking"], "practice": ["Subsets II", "Combination Sum II", "Permutations II", "Word Search", "N-Queens"] },
+        { "slug": "heaps-and-top-k", "title": "Heaps and top-k", "summary": "Keep the best k items seen so far in a small heap.", "viz": ["heaps-top-k"], "practice": ["Kth Largest Element in an Array", "Top K Frequent Elements", "K Closest Points to Origin"] },
+        { "slug": "greedy", "title": "Greedy", "summary": "Make the locally best choice, and prove it is safe.", "viz": ["greedy"], "practice": ["Jump Game II", "Gas Station", "Partition Labels"] }
+      ]
+    },
+    {
+      "level": "advanced",
+      "title": "Very hard patterns",
+      "intro": "The patterns that separate a pass from a strong pass at top product companies. Expect hard problems and full proofs of the running time.",
+      "lessons": [
+        { "slug": "monotonic-stack", "title": "Monotonic stack and deque", "summary": "Next greater, next smaller and window maximums in O(n), with a stack or deque kept in order.", "viz": ["monotonic-stack", "monotonic-deque"], "practice": ["Daily Temperatures", "Largest Rectangle in Histogram", "Sum of Subarray Minimums", "Sliding Window Maximum", "Shortest Subarray with Sum at Least K"] },
+        { "slug": "two-heaps", "title": "Two heaps", "summary": "Split values into a lower and an upper half to read the median at any time.", "viz": ["two-heaps"], "practice": ["Find Median from Data Stream", "IPO", "Sliding Window Median"] },
+        { "slug": "k-way-merge", "title": "K-way merge", "summary": "Merge many sorted streams with one heap of their fronts.", "viz": ["k-way-merge"], "practice": ["Merge k Sorted Lists", "Smallest Range Covering Elements from K Lists", "Find K Pairs with Smallest Sums"] },
+        { "slug": "tries", "title": "Tries", "summary": "A tree of letters for prefix search and word games.", "viz": ["trie"], "practice": ["Implement Trie (Prefix Tree)", "Design Add and Search Words Data Structure", "Word Search II"] },
+        { "slug": "graph-bfs-and-dfs", "title": "Graph BFS and DFS", "summary": "Grids and networks as graphs: flood fill, multi-source BFS and shortest unweighted paths.", "viz": ["islands", "grid-bfs"], "practice": ["Number of Islands", "Pacific Atlantic Water Flow", "Rotting Oranges", "Word Ladder", "Is Graph Bipartite?"] },
+        { "slug": "topological-sort", "title": "Topological sort", "summary": "Order tasks so every dependency comes first, and detect cycles.", "viz": ["topological-sort"], "practice": ["Course Schedule II", "Find Eventual Safe States", "Parallel Courses III"] },
+        { "slug": "union-find", "title": "Union-find", "summary": "Merge groups and test connection in almost O(1), plus minimum spanning trees.", "viz": ["union-find"], "practice": ["Redundant Connection", "Accounts Merge", "Min Cost to Connect All Points"] },
+        { "slug": "shortest-paths", "title": "Shortest paths", "summary": "Dijkstra, Bellman-Ford with a stop limit, and 0-1 BFS.", "viz": ["dijkstra"], "practice": ["Network Delay Time", "Path With Minimum Effort", "Cheapest Flights Within K Stops", "Minimum Obstacle Removal to Reach Corner"] },
+        { "slug": "dynamic-programming", "title": "Dynamic programming", "summary": "Define the state, write the recurrence, then fill the table: 1D, knapsack and string DP.", "viz": ["house-robber", "knapsack", "lcs"], "practice": ["House Robber II", "Partition Equal Subset Sum", "Coin Change II", "Longest Common Subsequence", "Edit Distance", "Burst Balloons"] },
+        { "slug": "bit-manipulation", "title": "Bit manipulation", "summary": "XOR, masks and the lowest set bit.", "viz": ["bit-manipulation"], "practice": ["Single Number III", "Counting Bits", "Partition to K Equal Sum Subsets"] },
+        { "slug": "segment-and-fenwick-trees", "title": "Segment and Fenwick trees", "summary": "Range sums, minimums and counts when the array keeps changing.", "viz": ["fenwick"], "practice": ["Range Sum Query - Mutable", "Count of Smaller Numbers After Self", "My Calendar III"] },
+        { "slug": "string-matching", "title": "String matching", "summary": "KMP's prefix table and rolling hashes for searching inside text.", "viz": ["kmp"], "practice": ["Find the Index of the First Occurrence in a String", "Repeated DNA Sequences", "Shortest Palindrome"] }
+      ]
+    }
+  ],
+  "cheatSheet": {
+    "title": "Which pattern? Clues in the problem",
+    "rows": [
+      ["Sorted array, find a pair or triple", "Two pointers"],
+      ["Longest or shortest contiguous part with a rule", "Sliding window"],
+      ["Count subarrays with a sum, negatives allowed", "Prefix sums with a hash map"],
+      ["Next greater or smaller, spans, histograms", "Monotonic stack"],
+      ["Maximum or minimum of every window", "Monotonic deque"],
+      ["\"Smallest value that works\", answer is a number", "Binary search on the answer"],
+      ["Values are 1 to n, find missing or repeated", "Cyclic sort"],
+      ["Top k, k-th largest, closest k", "Heap of size k"],
+      ["Running median", "Two heaps"],
+      ["All combinations, permutations, placements", "Backtracking"],
+      ["Prerequisites, build order, dependencies", "Topological sort"],
+      ["Are these connected? Merge groups", "Union-find"],
+      ["Fewest steps on a grid or unweighted graph", "BFS"],
+      ["Cheapest path with weights", "Dijkstra"],
+      ["Count ways, best total, choose or skip", "Dynamic programming"],
+      ["Prefix search over many words", "Trie"],
+      ["Range sums while values change", "Fenwick or segment tree"]
+    ]
+  }
+}

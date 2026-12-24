@@ -1,0 +1,359 @@
+{
+  "intro": "Problems that candidates and public question lists most often report from coding and system design rounds at top companies, grouped by company and tagged with the pattern they test. Each has a short description in our own words, a way to find the original problem, our solution sketch, and a link to the lesson that teaches the pattern.",
+  "disclaimer": "These are reported by candidates and collected from public lists, not confirmed by the companies, and question pools change often. Learn the patterns, not the list: the same ideas come back in new wording.",
+  "companies": [
+    {
+      "id": "google",
+      "name": "Google",
+      "note": "Often graph, search and design-of-data-structure problems.",
+      "questions": [
+        {
+          "title": "Word Ladder",
+          "pattern": "Graph BFS",
+          "level": "Hard",
+          "lesson": "dsa/graph-bfs-and-dfs",
+          "ask": "Turn one word into another by changing one letter at a time, each step being a real dictionary word. Find the fewest steps.",
+          "sketch": "Each word is a node; words one letter apart are neighbours. BFS from the start word gives the shortest path. To find neighbours fast, group words by patterns like `h*t`, or try all 26 letters at each position and check a set. BFS from both ends halves the work.",
+          "complexity": "O(N × L × 26) time for N words of length L."
+        },
+        {
+          "title": "Course Schedule II",
+          "pattern": "Topological sort",
+          "level": "Medium",
+          "lesson": "dsa/topological-sort",
+          "ask": "Given courses and prerequisite pairs, return an order to take them all, or an empty list if it is impossible.",
+          "sketch": "Build a graph and count incoming edges. Repeatedly take courses with no remaining prerequisites (Kahn's algorithm). If some courses are never freed, there is a cycle.",
+          "complexity": "O(V + E)."
+        },
+        {
+          "title": "Sliding Window Maximum",
+          "pattern": "Monotonic deque",
+          "level": "Hard",
+          "lesson": "dsa/monotonic-stack",
+          "ask": "For every window of k consecutive numbers, report the largest.",
+          "sketch": "Keep indexes in a deque with values decreasing. Drop smaller values from the back when a new value arrives, drop the front when it leaves the window, and read the maximum at the front.",
+          "complexity": "O(n) time, O(k) space."
+        },
+        {
+          "title": "Koko Eating Bananas",
+          "pattern": "Binary search on the answer",
+          "level": "Medium",
+          "lesson": "dsa/binary-search-on-the-answer",
+          "ask": "Find the slowest eating speed that finishes all piles within h hours.",
+          "sketch": "If a speed works, every faster speed works, so binary search the speed from 1 to the largest pile, checking total hours at each middle speed.",
+          "complexity": "O(n log m), m the largest pile."
+        },
+        {
+          "title": "Merge k Sorted Lists",
+          "pattern": "K-way merge",
+          "level": "Hard",
+          "lesson": "dsa/k-way-merge",
+          "ask": "Combine k sorted linked lists into one sorted list.",
+          "sketch": "Put the head of each list in a min-heap. Pop the smallest, append it, and push that node's next. Alternatively merge lists in pairs, like merge sort.",
+          "complexity": "O(N log k) for N nodes."
+        },
+        {
+          "title": "Find Median from Data Stream",
+          "pattern": "Two heaps",
+          "level": "Hard",
+          "lesson": "dsa/two-heaps",
+          "ask": "Support adding numbers one by one and asking for the current median at any time.",
+          "sketch": "A max-heap holds the smaller half and a min-heap the larger half, balanced in size. The median is the top of the bigger heap, or the average of both tops.",
+          "complexity": "O(log n) per add, O(1) per median."
+        },
+        {
+          "title": "Serialize and Deserialize Binary Tree",
+          "pattern": "Tree DFS",
+          "level": "Hard",
+          "lesson": "dsa/tree-dfs",
+          "ask": "Turn a binary tree into a string and rebuild exactly the same tree from it.",
+          "sketch": "Pre-order DFS, writing a marker such as `#` for missing children. To rebuild, read tokens in the same order recursively: a value makes a node, then build its left and right subtrees.",
+          "complexity": "O(n) both ways."
+        }
+      ]
+    },
+    {
+      "id": "meta",
+      "name": "Meta (Facebook, Instagram, WhatsApp)",
+      "note": "Often fast, medium problems on arrays, strings and trees, two per round.",
+      "questions": [
+        {
+          "title": "Minimum Remove to Make Valid Parentheses",
+          "pattern": "Stack",
+          "level": "Medium",
+          "lesson": "dsa/stacks-and-queues",
+          "ask": "Delete as few brackets as possible from a string so that its brackets are balanced.",
+          "sketch": "Scan once with a stack of indexes of unmatched `(`. A `)` with an empty stack is marked for removal. At the end, everything left in the stack is also removed.",
+          "complexity": "O(n)."
+        },
+        {
+          "title": "Subarray Sum Equals K",
+          "pattern": "Prefix sums",
+          "level": "Medium",
+          "lesson": "dsa/prefix-sums",
+          "ask": "Count the contiguous subarrays whose sum is exactly k. Numbers may be negative.",
+          "sketch": "Keep a running total and a hash map from each total seen to how often. At each index add the count of earlier totals equal to total − k.",
+          "complexity": "O(n) time and space."
+        },
+        {
+          "title": "Lowest Common Ancestor of a Binary Tree",
+          "pattern": "Tree DFS",
+          "level": "Medium",
+          "lesson": "dsa/tree-dfs",
+          "ask": "Find the deepest node that has both given nodes in its subtree.",
+          "sketch": "Recurse: return the node if it is one of the targets; otherwise ask both children. If both sides return something, the current node is the answer; otherwise pass up whichever side found something.",
+          "complexity": "O(n)."
+        },
+        {
+          "title": "Valid Palindrome II",
+          "pattern": "Two pointers",
+          "level": "Easy",
+          "lesson": "dsa/two-pointers",
+          "ask": "Can the string become a palindrome after deleting at most one character?",
+          "sketch": "Move pointers inward from both ends. At the first mismatch, check whether skipping the left character or the right character leaves a palindrome.",
+          "complexity": "O(n)."
+        },
+        {
+          "title": "Random Pick with Weight",
+          "pattern": "Prefix sums + binary search",
+          "level": "Medium",
+          "lesson": "dsa/binary-search",
+          "ask": "Pick an index at random, with each index chosen in proportion to its weight.",
+          "sketch": "Build prefix sums of the weights. Draw a random number in [0, total) and binary search for the first prefix sum greater than it.",
+          "complexity": "O(n) setup, O(log n) per pick."
+        },
+        {
+          "title": "Binary Tree Vertical Order Traversal",
+          "pattern": "Tree BFS",
+          "level": "Medium",
+          "lesson": "dsa/tree-bfs",
+          "ask": "List the tree's values column by column from left to right, top to bottom inside each column.",
+          "sketch": "BFS with each node's column number (left child −1, right child +1). Group values by column in a hash map, tracking the smallest and largest column, then output in order.",
+          "complexity": "O(n)."
+        }
+      ]
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "note": "Coding plus questions on its Leadership Principles; LRU-style design problems are common.",
+      "questions": [
+        {
+          "title": "LRU Cache",
+          "pattern": "Hash map + linked list",
+          "level": "Medium",
+          "lesson": "dsa/hash-maps",
+          "ask": "Build a fixed-size cache that evicts the least recently used item, with O(1) get and put.",
+          "sketch": "A hash map from key to node in a doubly linked list ordered by use. Every access moves the node to the front; when full, remove the node at the back. In Python, `OrderedDict` does this.",
+          "complexity": "O(1) per operation."
+        },
+        {
+          "title": "Merge Intervals",
+          "pattern": "Intervals",
+          "level": "Medium",
+          "lesson": "dsa/intervals",
+          "ask": "Merge all overlapping time ranges.",
+          "sketch": "Sort by start. Extend the last merged interval while the next one starts before it ends; otherwise start a new one.",
+          "complexity": "O(n log n)."
+        },
+        {
+          "title": "Number of Islands",
+          "pattern": "Grid DFS/BFS",
+          "level": "Medium",
+          "lesson": "dsa/graph-bfs-and-dfs",
+          "ask": "Count groups of connected land cells in a grid.",
+          "sketch": "Scan every cell; on unvisited land, count one island and flood-fill all connected land so it is not counted again.",
+          "complexity": "O(rows × columns)."
+        },
+        {
+          "title": "K Closest Points to Origin",
+          "pattern": "Heap of size k",
+          "level": "Medium",
+          "lesson": "dsa/heaps-and-top-k",
+          "ask": "Return the k points nearest to (0, 0).",
+          "sketch": "Keep a max-heap of size k by squared distance; when it grows past k, drop the farthest. Quickselect gives average O(n).",
+          "complexity": "O(n log k)."
+        },
+        {
+          "title": "Product of Array Except Self",
+          "pattern": "Prefix and suffix products",
+          "level": "Medium",
+          "lesson": "dsa/prefix-sums",
+          "ask": "For each position, the product of all other numbers, without using division.",
+          "sketch": "One pass left to right stores the product of everything before each index; a pass right to left multiplies in the product of everything after.",
+          "complexity": "O(n) time, O(1) extra space besides the output."
+        },
+        {
+          "title": "Min Cost to Connect All Points",
+          "pattern": "Minimum spanning tree",
+          "level": "Medium",
+          "lesson": "dsa/union-find",
+          "ask": "Connect all points with cables at the lowest total Manhattan distance.",
+          "sketch": "Build a minimum spanning tree: Prim's with a heap, or Kruskal's by sorting all pairs and joining with union-find. For dense inputs, an O(n²) Prim's without a heap is simplest.",
+          "complexity": "O(n² log n) with Kruskal, O(n²) with array Prim's."
+        }
+      ]
+    },
+    {
+      "id": "microsoft",
+      "name": "Microsoft",
+      "note": "Often classic linked list, string and tree problems.",
+      "questions": [
+        {
+          "title": "Longest Substring Without Repeating Characters",
+          "pattern": "Sliding window",
+          "level": "Medium",
+          "lesson": "dsa/sliding-window",
+          "ask": "Length of the longest run of characters with no repeats.",
+          "sketch": "Grow a window to the right; remember each character's last index; when a character repeats inside the window, jump the left edge past its previous position.",
+          "complexity": "O(n)."
+        },
+        {
+          "title": "Reverse Nodes in k-Group",
+          "pattern": "Linked list reversal",
+          "level": "Hard",
+          "lesson": "dsa/linked-list-reversal",
+          "ask": "Reverse a linked list k nodes at a time, leaving a short last group as it is.",
+          "sketch": "Use a dummy head. For each group, check k nodes exist, reverse them in place with prev/cur pointers, then reconnect the group's new head and tail to the rest.",
+          "complexity": "O(n) time, O(1) space."
+        },
+        {
+          "title": "Group Anagrams",
+          "pattern": "Hashing",
+          "level": "Medium",
+          "lesson": "dsa/hashing",
+          "ask": "Group words that are made of the same letters.",
+          "sketch": "Use a hash map keyed by each word's sorted letters (or a 26-count tuple) and collect words per key.",
+          "complexity": "O(n × L log L), or O(n × L) with counts."
+        },
+        {
+          "title": "Binary Tree Level Order Traversal",
+          "pattern": "Tree BFS",
+          "level": "Medium",
+          "lesson": "dsa/tree-bfs",
+          "ask": "Return the values of a tree level by level.",
+          "sketch": "BFS with a queue; process exactly the current queue length each round to collect one level.",
+          "complexity": "O(n)."
+        },
+        {
+          "title": "Maximal Square",
+          "pattern": "Dynamic programming",
+          "level": "Medium",
+          "lesson": "dsa/dynamic-programming",
+          "ask": "Area of the largest square made only of 1s in a grid.",
+          "sketch": "dp[r][c] is the side of the largest square ending at (r, c): one more than the minimum of the cells above, left and above-left, when the cell is 1.",
+          "complexity": "O(rows × columns)."
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "note": "Often practical data structure and iterator questions, plus team-specific domain questions.",
+      "questions": [
+        {
+          "title": "3Sum",
+          "pattern": "Two pointers",
+          "level": "Medium",
+          "lesson": "dsa/two-pointers",
+          "ask": "Find all unique triples that add up to zero.",
+          "sketch": "Sort. Fix each number, then move two pointers inward over the rest looking for the negative of it; skip duplicates at every level.",
+          "complexity": "O(n²)."
+        },
+        {
+          "title": "Design Add and Search Words Data Structure",
+          "pattern": "Trie",
+          "level": "Medium",
+          "lesson": "dsa/tries",
+          "ask": "Store words and search them, where `.` in a search matches any letter.",
+          "sketch": "Insert words into a trie. Search with DFS: a normal letter follows one child, a dot tries every child.",
+          "complexity": "O(L) insert; search is O(L) without dots, more with many dots."
+        },
+        {
+          "title": "Word Break",
+          "pattern": "Dynamic programming",
+          "level": "Medium",
+          "lesson": "dsa/dynamic-programming",
+          "ask": "Can a string be split into dictionary words?",
+          "sketch": "ok[i] is true when some word ends at i and ok[start of that word] is true. Check words up to the longest dictionary length.",
+          "complexity": "O(n × L) with a set lookup per piece."
+        },
+        {
+          "title": "Spiral Matrix",
+          "pattern": "Matrix traversal",
+          "level": "Medium",
+          "lesson": "dsa/arrays-and-strings",
+          "ask": "Return a matrix's values in clockwise spiral order.",
+          "sketch": "Keep four boundaries (top, bottom, left, right); walk one side at a time and shrink that boundary, stopping when they cross.",
+          "complexity": "O(rows × columns)."
+        }
+      ]
+    },
+    {
+      "id": "system-design",
+      "name": "System design rounds",
+      "note": "Prompts candidates report at Google, Meta, Amazon, Netflix and Uber. Answers are about trade-offs, not one right design.",
+      "questions": [
+        {
+          "title": "Design a chat app like WhatsApp",
+          "pattern": "Real-time messaging",
+          "level": "Hard",
+          "lesson": "system-design/whatsapp-case-study",
+          "ask": "One-to-one and group messages, delivery and read receipts, offline users, and huge scale.",
+          "sketch": "Persistent connections to connection servers; route by user id to the server holding the receiver's connection; store-and-forward for offline users; receipts as small messages; group fan-out; message ids sortable by time; end-to-end encryption means servers store only encrypted bytes.",
+          "complexity": ""
+        },
+        {
+          "title": "Design a URL shortener",
+          "pattern": "Read-heavy key-value",
+          "level": "Medium",
+          "lesson": "system-design/design-end-to-end",
+          "ask": "Create short links and redirect billions of clicks quickly.",
+          "sketch": "Base-62 codes from unique ids; a key-value store; a cache in front because a few links get most clicks; clicks logged through a queue so analytics never slows redirects.",
+          "complexity": ""
+        },
+        {
+          "title": "Design a news feed",
+          "pattern": "Fan-out and caching",
+          "level": "Hard",
+          "lesson": "system-design/caching",
+          "ask": "Show each user recent posts from people they follow, ranked.",
+          "sketch": "Fan-out on write (push post ids to followers' cached feeds) for normal users; fan-out on read for accounts with millions of followers; mix both at read time; rank with a model; cache heavily.",
+          "complexity": ""
+        },
+        {
+          "title": "Design a rate limiter",
+          "pattern": "Rate limiting",
+          "level": "Medium",
+          "lesson": "system-design/rate-limiting",
+          "ask": "Stop any one client from sending more than N requests per minute across many servers.",
+          "sketch": "Token bucket or sliding-window counters kept in a shared fast store like Redis, keyed by user or API key; atomic increments; return HTTP 429 with a retry time; fail open or closed by policy.",
+          "complexity": ""
+        },
+        {
+          "title": "Design a job queue for sending emails",
+          "pattern": "Queues and retries",
+          "level": "Medium",
+          "lesson": "system-design/queues-and-async",
+          "ask": "Send confirmation emails reliably without slowing down signups.",
+          "sketch": "Save the user, enqueue a job, reply at once; workers send with retries and backoff; idempotency keys prevent duplicates; a dead-letter queue for repeated failures; monitor queue depth.",
+          "complexity": ""
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Coding Interview: Top 50 Most Asked Problems by Company (techinterview.org)",
+      "url": "https://www.techinterview.org/post/3233474385/coding-interview-top-50-most-asked-problems-by-company-google-amazon-meta-apple-microsoft-blind-75-neetcode-150/"
+    },
+    {
+      "name": "LeetCode company-wise problem lists, from LeetCode company tags, May 2022 (GitHub)",
+      "url": "https://github.com/hxu296/leetcode-company-wise-problems-2022"
+    },
+    {
+      "name": "LeetCode discussion: popular company questions by topic",
+      "url": "https://leetcode.com/discuss/post/6751308/popular-company-questions-by-topic-vol-2-wc27/"
+    }
+  ]
+}

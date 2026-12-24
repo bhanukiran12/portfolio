@@ -1,0 +1,42 @@
+{
+  "id": "forward-deployed-engineering",
+  "order": 4,
+  "title": "Forward deployed engineering",
+  "shortTitle": "Forward deployed eng.",
+  "icon": "M4 20l5-14 3 8 3-5 5 11 M3 20h18",
+  "short": "The engineer who works inside a customer's world: find the real problem, build on their data and systems, ship AI that works there, and bring lessons back to the product.",
+  "description": "Forward deployed engineers (FDEs) sit between a product team and a customer. They learn the customer's workflow, write code against messy real data, and get a working system into daily use. Palantir made the role famous; AI companies now hire FDEs to turn models into products that companies actually use.",
+  "audience": "Developers who like talking to users as much as writing code, and anyone aiming for FDE, solutions engineer or AI deployment roles.",
+  "why": "AI companies such as OpenAI have built FDE teams because connecting models to real company workflows is the hard part (The Pragmatic Engineer, Aug 2025).",
+  "facts": ["Case studies", "Templates you can reuse"],
+  "levels": [
+    {
+      "level": "beginner",
+      "title": "The job",
+      "lessons": [
+        { "slug": "what-an-fde-does", "title": "What a forward deployed engineer does", "summary": "The role, where it came from, and a week in the life." },
+        { "slug": "discovery", "title": "Discovery: finding the real problem", "summary": "Shadow the users, map the workflow, and write the problem in one sentence." },
+        { "slug": "scoping", "title": "Scoping and success metrics", "summary": "Pick the smallest version that proves value, and agree how you will measure it." }
+      ]
+    },
+    {
+      "level": "intermediate",
+      "title": "Building on the customer's ground",
+      "lessons": [
+        { "slug": "messy-data", "title": "Working with messy customer data", "summary": "Spreadsheets, exports and old databases: clean, join and check them safely." },
+        { "slug": "integrations", "title": "Integrations", "summary": "APIs, single sign-on, webhooks and the systems you must not break." },
+        { "slug": "deploying-ai", "title": "Deploying AI at a customer", "summary": "RAG and agents on private data, evaluations, and human review." },
+        { "slug": "demos-and-pilots", "title": "Demos, pilots and rollout", "summary": "From a demo to a pilot to daily use, and how adoption really happens." }
+      ]
+    },
+    {
+      "level": "advanced",
+      "title": "Leading deployments",
+      "lessons": [
+        { "slug": "security-and-compliance", "title": "Security, privacy and compliance", "summary": "Least privilege, data residency, audits and what enterprise buyers check." },
+        { "slug": "product-feedback", "title": "Turning field work into product", "summary": "Spot the pattern across customers and build it once for everyone." },
+        { "slug": "fde-case-studies", "title": "Case studies", "summary": "How Palantir, OpenAI and others describe their forward deployed work." }
+      ]
+    }
+  ]
+}

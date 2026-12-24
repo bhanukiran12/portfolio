@@ -1,0 +1,41 @@
+{
+  "id": "computer-architecture",
+  "order": 7,
+  "title": "Computer architecture",
+  "shortTitle": "Computer architecture",
+  "icon": "M7 7h10v10H7z M10 10h4v4h-4z M9 3v4 M15 3v4 M9 17v4 M15 17v4 M3 9h4 M3 15h4 M17 9h4 M17 15h4",
+  "short": "How a CPU really runs your code: binary, instructions, the memory hierarchy and caches, pipelines, multicore, GPUs and AI chips like Google's TPU.",
+  "description": "Learn why the same algorithm can run ten times faster when it reads memory in order, why phones have many kinds of cores, and why AI runs on GPUs and TPUs. Concrete numbers, diagrams and examples from Apple, Google and NVIDIA.",
+  "audience": "Students taking computer organisation, and programmers who want to write fast code and understand hardware news.",
+  "why": "Performance work, systems roles and AI infrastructure all depend on knowing how hardware behaves, and AI chips are one of the fastest-growing areas of the industry.",
+  "facts": ["Real latency numbers", "CPU, GPU and TPU"],
+  "levels": [
+    {
+      "level": "beginner",
+      "title": "From bits to instructions",
+      "lessons": [
+        { "slug": "memory-hierarchy", "title": "The memory hierarchy", "summary": "Registers, caches, RAM and disk: how much slower each step is, and why it matters." },
+        { "slug": "binary-and-data", "title": "Binary and how data is stored", "summary": "Bits, bytes, integers, two's complement, floating point and text." },
+        { "slug": "how-a-cpu-runs", "title": "How a CPU runs a program", "summary": "Fetch, decode, execute, registers and the instruction set." }
+      ]
+    },
+    {
+      "level": "intermediate",
+      "title": "Making it fast",
+      "lessons": [
+        { "slug": "caches", "title": "Caches in depth", "summary": "Cache lines, hits and misses, and why order of access changes speed." },
+        { "slug": "pipelining", "title": "Pipelining and branch prediction", "summary": "Overlapping instructions, hazards, and what a mispredicted branch costs." },
+        { "slug": "multicore", "title": "Multicore and parallelism", "summary": "Cores, hyper-threading, cache coherence and Amdahl's law." }
+      ]
+    },
+    {
+      "level": "advanced",
+      "title": "Modern chips",
+      "lessons": [
+        { "slug": "gpus", "title": "GPUs", "summary": "Thousands of simple cores for graphics and for training AI." },
+        { "slug": "ai-accelerators", "title": "AI accelerators: TPUs and NPUs", "summary": "Why Google built the TPU, and the neural engines in phones." },
+        { "slug": "arm-vs-x86", "title": "ARM versus x86, and Apple silicon", "summary": "Instruction sets, power efficiency and unified memory." }
+      ]
+    }
+  ]
+}
