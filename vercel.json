@@ -13,58 +13,11 @@
       "continue": true
     },
     {
-      "src": "/robots.txt",
-      "dest": "/personal-robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "(www\\.)?bhanubeyond\\.com|bhanukiran\\.vercel\\.app"
-        }
-      ]
-    },
-    {
-      "src": "/sitemap.xml",
-      "dest": "/personal-sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "(www\\.)?bhanubeyond\\.com|bhanukiran\\.vercel\\.app"
-        }
-      ]
-    },
-    {
-      "src": "/llms.txt",
-      "dest": "/personal-llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "(www\\.)?bhanubeyond\\.com|bhanukiran\\.vercel\\.app"
-        }
-      ]
-    },
-    {
-      "src": "/favicon.svg",
-      "dest": "/personal-favicon.svg",
-      "has": [
-        {
-          "type": "host",
-          "value": "(www\\.)?bhanubeyond\\.com|bhanukiran\\.vercel\\.app"
-        }
-      ]
-    },
-    {
-      "src": "/((?!api/|assets/|images/|personal-|professional\\.html).*)",
-      "dest": "/professional.html",
-      "has": [
-        {
-          "type": "host",
-          "value": "(www\\.)?bhanubeyond\\.com|bhanukiran\\.vercel\\.app"
-        }
-      ]
-    },
-    {
-      "src": "/professional.html",
-      "dest": "/index.html",
+      "src": "/(.*)",
+      "status": 301,
+      "headers": {
+        "Location": "https://www.bhanubeyond.com/projects"
+      },
       "has": [
         {
           "type": "host",
@@ -73,39 +26,58 @@
       ]
     },
     {
+      "src": "/robots.txt",
+      "dest": "/personal-robots.txt"
+    },
+    {
+      "src": "/sitemap.xml",
+      "dest": "/personal-sitemap.xml"
+    },
+    {
+      "src": "/llms.txt",
+      "dest": "/personal-llms.txt"
+    },
+    {
+      "src": "/favicon.svg",
+      "dest": "/personal-favicon.svg"
+    },
+    {
+      "src": "/ads\\.txt",
+      "dest": "/personal-ads.txt"
+    },
+    {
+      "src": "/blog/(.+)\\.html",
+      "status": 301,
+      "headers": {
+        "Location": "/blog/$1"
+      }
+    },
+    {
+      "src": "/blog/?",
+      "dest": "/blog/index.html"
+    },
+    {
+      "src": "/blog/([a-z0-9-]+)/?",
+      "dest": "/blog/$1.html"
+    },
+    {
+      "src": "/(projects|work|work-with-me)/?",
+      "dest": "/page-projects.html"
+    },
+    {
+      "src": "/(resume|start)/?",
+      "dest": "/page-$1.html"
+    },
+    {
+      "src": "/(about|contact|privacy)/?",
+      "dest": "/pages/$1.html"
+    },
+    {
+      "src": "/((?!api/|assets/|images/|blog/|pages/|personal-|professional\\.html).*)",
+      "dest": "/professional.html"
+    },
+    {
       "handle": "filesystem"
-    },
-    {
-      "src": "/work-with-me",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/web-experiences",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/custom-software",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/ai-automation",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/insights",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/insights/(.*)",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/privacy",
-      "dest": "/index.html"
-    },
-    {
-      "src": "/terms",
-      "dest": "/index.html"
     }
   ]
 }

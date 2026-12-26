@@ -5,11 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "node scripts/build-blog.mjs && tsc -b && vite build && node scripts/seo-pages.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
     "record-demos": "node scripts/record-demos.mjs",
-    "make-og": "node scripts/make-og.mjs"
+    "make-og": "node scripts/make-og.mjs",
+    "blog": "node scripts/build-blog.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "^4.4.1",

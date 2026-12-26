@@ -1,0 +1,22 @@
+{
+  "home": {
+    "title": "Bhanu Beyond | Bhanu Kiran on Software, AI and Ideas",
+    "description": "Bhanu Kiran is an engineer in Hyderabad who builds with AI and writes about software, AI in plain words and ideas that help people who build.",
+    "path": "/"
+  },
+  "projects": {
+    "title": "Projects | Bhanu Beyond",
+    "description": "What Bhanu Kiran has built: Schedora, a WhatsApp AI support chatbot and a lead management pipeline, with the stack and lessons behind each.",
+    "path": "/projects"
+  },
+  "start": {
+    "title": "Start here | Bhanu Beyond",
+    "description": "Quick links to Bhanu Kiran's blog, projects and contact details.",
+    "path": "/start"
+  },
+  "resume": {
+    "title": "Resume of Vemula Bhanu Kiran | Bhanu Beyond",
+    "description": "Vemula Bhanu Kiran: experience, skills and education in full-stack development, backend systems and AI engineering.",
+    "path": "/resume"
+  }
+}
