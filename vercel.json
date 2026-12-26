@@ -13,6 +13,26 @@
       "continue": true
     },
     {
+      "src": "/robots.txt",
+      "dest": "/tools-robots.txt",
+      "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
+    },
+    {
+      "src": "/sitemap.xml",
+      "dest": "/tools-sitemap.xml",
+      "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
+    },
+    {
+      "src": "/([a-z0-9-]+)/?",
+      "dest": "/tools/$1/index.html",
+      "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
+    },
+    {
+      "src": "/",
+      "dest": "/tools/index.html",
+      "has": [{ "type": "host", "value": "tools\\.bhanubeyond\\.com" }]
+    },
+    {
       "src": "/(.*)",
       "status": 301,
       "headers": {
@@ -73,7 +93,7 @@
       "dest": "/pages/$1.html"
     },
     {
-      "src": "/((?!api/|assets/|images/|blog/|pages/|personal-|professional\\.html).*)",
+      "src": "/((?!api/|assets/|images/|blog/|pages/|tools|personal-|professional\\.html).*)",
       "dest": "/professional.html"
     },
     {

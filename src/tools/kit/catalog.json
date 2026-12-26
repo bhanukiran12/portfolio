@@ -1,0 +1,437 @@
+{
+  "_note": "Tool pages. scripts/make-tool-pages.mjs writes tools/<slug>/index.html from this list. 'kind' picks the component in src/tools/kit/main.tsx.",
+  "groups": [
+    {
+      "id": "pdf",
+      "label": "PDF tools"
+    },
+    {
+      "id": "image",
+      "label": "Image tools"
+    },
+    {
+      "id": "video",
+      "label": "Video tools"
+    },
+    {
+      "id": "career",
+      "label": "Career tools"
+    },
+    {
+      "id": "productivity",
+      "label": "Productivity"
+    },
+    {
+      "id": "writing",
+      "label": "Writing tools"
+    },
+    {
+      "id": "design",
+      "label": "Design tools"
+    },
+    {
+      "id": "code",
+      "label": "Code tools"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "pdf-to-word",
+      "group": "pdf",
+      "kind": "pdf-to-word",
+      "name": "PDF to Word",
+      "title": "PDF to Word Converter, Free and Private",
+      "desc": "Turn the text of a PDF into an editable Word (.docx) file, right in your browser. Nothing is uploaded."
+    },
+    {
+      "slug": "pdf-to-jpg",
+      "group": "pdf",
+      "kind": "pdf-to-image",
+      "to": "image/jpeg",
+      "name": "PDF to JPG",
+      "title": "PDF to JPG Converter, Free and Private",
+      "desc": "Save every page of a PDF as a JPG image in your browser. Download pages one by one or as a zip. Nothing is uploaded."
+    },
+    {
+      "slug": "pdf-to-png",
+      "group": "pdf",
+      "kind": "pdf-to-image",
+      "to": "image/png",
+      "name": "PDF to PNG",
+      "title": "PDF to PNG Converter, Free and Private",
+      "desc": "Save every page of a PDF as a sharp PNG image in your browser. Nothing is uploaded."
+    },
+    {
+      "slug": "jpg-to-pdf",
+      "group": "pdf",
+      "kind": "images-to-pdf",
+      "name": "JPG to PDF",
+      "title": "JPG to PDF Converter, Combine Images into a PDF",
+      "desc": "Put JPG, PNG or WebP images into one PDF, in the order you choose. Runs in your browser, nothing is uploaded."
+    },
+    {
+      "slug": "merge-pdf",
+      "group": "pdf",
+      "kind": "merge-pdf",
+      "name": "Merge PDF",
+      "title": "Merge PDF Files Free, No Upload",
+      "desc": "Combine several PDF files into one, in the order you want. Runs in your browser, so your files stay private."
+    },
+    {
+      "slug": "split-pdf",
+      "group": "pdf",
+      "kind": "split-pdf",
+      "name": "Split PDF",
+      "title": "Split PDF or Extract Pages, Free and Private",
+      "desc": "Pull out the pages you need from a PDF, or split it into one file per page. Runs in your browser."
+    },
+    {
+      "slug": "jpg-to-png",
+      "group": "image",
+      "kind": "image-convert",
+      "from": "JPG",
+      "to": "image/png",
+      "name": "JPG to PNG",
+      "title": "JPG to PNG Converter, Free and Private",
+      "desc": "Convert JPG images to PNG in your browser, one or many at a time. Nothing is uploaded."
+    },
+    {
+      "slug": "png-to-jpg",
+      "group": "image",
+      "kind": "image-convert",
+      "from": "PNG",
+      "to": "image/jpeg",
+      "name": "PNG to JPG",
+      "title": "PNG to JPG Converter, Free and Private",
+      "desc": "Convert PNG images to smaller JPG files in your browser. Pick the quality and the background colour."
+    },
+    {
+      "slug": "webp-to-png",
+      "group": "image",
+      "kind": "image-convert",
+      "from": "WebP",
+      "to": "image/png",
+      "name": "WebP to PNG",
+      "title": "WebP to PNG Converter, Free and Private",
+      "desc": "Convert WebP images to PNG in your browser. Works with many files at once, nothing is uploaded."
+    },
+    {
+      "slug": "webp-to-jpg",
+      "group": "image",
+      "kind": "image-convert",
+      "from": "WebP",
+      "to": "image/jpeg",
+      "name": "WebP to JPG",
+      "title": "WebP to JPG Converter, Free and Private",
+      "desc": "Convert WebP images to JPG in your browser so they open everywhere. Nothing is uploaded."
+    },
+    {
+      "slug": "png-to-webp",
+      "group": "image",
+      "kind": "image-convert",
+      "from": "PNG",
+      "to": "image/webp",
+      "name": "PNG to WebP",
+      "title": "PNG to WebP Converter for Faster Websites",
+      "desc": "Convert PNG images to lighter WebP files for your website, in your browser. Nothing is uploaded."
+    },
+    {
+      "slug": "jpg-to-webp",
+      "group": "image",
+      "kind": "image-convert",
+      "from": "JPG",
+      "to": "image/webp",
+      "name": "JPG to WebP",
+      "title": "JPG to WebP Converter for Faster Websites",
+      "desc": "Convert JPG photos to WebP to make web pages load faster. Runs in your browser."
+    },
+    {
+      "slug": "svg-to-png",
+      "group": "image",
+      "kind": "svg-to-png",
+      "name": "SVG to PNG",
+      "title": "SVG to PNG Converter, Any Size",
+      "desc": "Turn SVG files into PNG images at the size you need, with or without a background. Runs in your browser."
+    },
+    {
+      "slug": "image-compressor",
+      "group": "image",
+      "kind": "compress",
+      "name": "Image compressor",
+      "title": "Image Compressor, Reduce JPG, PNG and WebP Size",
+      "desc": "Make photos and images smaller for email, forms and websites. See the size before and after. Runs in your browser."
+    },
+    {
+      "slug": "image-resizer",
+      "group": "image",
+      "kind": "resize",
+      "name": "Image resizer",
+      "title": "Image Resizer, Change Width and Height Free",
+      "desc": "Resize images to exact pixels or a percentage, for job portals, forms and social posts. Runs in your browser."
+    },
+    {
+      "slug": "reorder-pdf",
+      "group": "pdf",
+      "kind": "reorder-pdf",
+      "name": "Reorder PDF pages",
+      "title": "Reorder, Rotate or Delete PDF Pages",
+      "desc": "See every page, move them around, rotate or remove pages, then save a new PDF. Runs in your browser."
+    },
+    {
+      "slug": "compress-pdf",
+      "group": "pdf",
+      "kind": "compress-pdf",
+      "name": "Compress PDF",
+      "title": "Compress PDF Files, Reduce PDF Size",
+      "desc": "Shrink scanned and photo-heavy PDFs for email and upload limits. Runs in your browser, nothing is uploaded."
+    },
+    {
+      "slug": "sign-pdf",
+      "group": "pdf",
+      "kind": "sign-pdf",
+      "name": "Add signature to PDF",
+      "title": "Add Your Signature Image to a PDF",
+      "desc": "Place a picture of your signature on any page of a PDF. Runs in your browser, nothing is uploaded."
+    },
+    {
+      "slug": "salary-calculator",
+      "group": "career",
+      "kind": "salary",
+      "name": "CTC to in-hand salary",
+      "title": "CTC to In-Hand Salary Calculator (India, FY 2026-27)",
+      "desc": "See your monthly take-home from your CTC, with PF, professional tax and income tax under the new or old regime."
+    },
+    {
+      "slug": "cover-letter-builder",
+      "group": "career",
+      "kind": "cover-letter",
+      "name": "Cover letter builder",
+      "title": "Free Cover Letter Builder",
+      "desc": "Fill a short form and get a clear, personal cover letter you can edit, copy or download as Word."
+    },
+    {
+      "slug": "photo-signature-resizer",
+      "group": "career",
+      "kind": "photo-resizer",
+      "name": "Photo and signature resizer",
+      "title": "Photo and Signature Resizer for Job and Exam Forms",
+      "desc": "Resize and crop your photo or signature to the exact pixels and KB size a form asks for. Runs in your browser."
+    },
+    {
+      "slug": "pomodoro-timer",
+      "group": "productivity",
+      "kind": "pomodoro",
+      "name": "Pomodoro timer",
+      "title": "Pomodoro Timer, Free Focus Timer",
+      "desc": "A simple focus timer with short and long breaks and a daily session count. Works offline."
+    },
+    {
+      "slug": "kanban-board",
+      "group": "productivity",
+      "kind": "kanban",
+      "name": "To-do and Kanban board",
+      "title": "Free To-Do List and Kanban Board",
+      "desc": "Plan tasks in To do, Doing and Done columns. Saved in your browser, no sign-up."
+    },
+    {
+      "slug": "habit-tracker",
+      "group": "productivity",
+      "kind": "habits",
+      "name": "Habit tracker",
+      "title": "Free Habit Tracker with Streaks",
+      "desc": "Tick off daily habits and watch your streaks grow. Saved in your browser, no sign-up."
+    },
+    {
+      "slug": "notes",
+      "group": "productivity",
+      "kind": "notes",
+      "name": "Markdown notes",
+      "title": "Free Markdown Notes, Private and Offline",
+      "desc": "Quick notes with Markdown, search and export. Saved only in your browser."
+    },
+    {
+      "slug": "time-zone-planner",
+      "group": "productivity",
+      "kind": "timezones",
+      "name": "Time zone meeting planner",
+      "title": "Time Zone Meeting Planner",
+      "desc": "Find a meeting time that works across cities and time zones."
+    },
+    {
+      "slug": "countdown",
+      "group": "productivity",
+      "kind": "countdowns",
+      "name": "Countdown tracker",
+      "title": "Countdown and Deadline Tracker",
+      "desc": "See how many days are left until exams, interviews, launches or trips."
+    },
+    {
+      "slug": "weekly-planner",
+      "group": "productivity",
+      "kind": "weekly",
+      "name": "Weekly planner",
+      "title": "Free Printable Weekly Planner",
+      "desc": "Plan your week hour by hour and print it. Saved in your browser."
+    },
+    {
+      "slug": "study-planner",
+      "group": "productivity",
+      "kind": "study",
+      "name": "Study planner",
+      "title": "Study Planner, Exam Timetable Maker",
+      "desc": "Split your syllabus into daily goals up to your exam date, with revision days."
+    },
+    {
+      "slug": "word-counter",
+      "group": "writing",
+      "kind": "word-counter",
+      "name": "Word counter",
+      "title": "Word and Character Counter",
+      "desc": "Count words, characters, sentences and reading time as you type, with limits for LinkedIn, X and more."
+    },
+    {
+      "slug": "readability-checker",
+      "group": "writing",
+      "kind": "readability",
+      "name": "Readability checker",
+      "title": "Readability Checker, Make Writing Clearer",
+      "desc": "Get a reading ease score and simple tips to make your writing easier to read."
+    },
+    {
+      "slug": "markdown-to-html",
+      "group": "writing",
+      "kind": "markdown",
+      "name": "Markdown to HTML",
+      "title": "Markdown to HTML Converter with Preview",
+      "desc": "Write Markdown and get clean HTML with a live preview. Copy or download the result."
+    },
+    {
+      "slug": "color-palette",
+      "group": "design",
+      "kind": "palette",
+      "name": "Colour palette generator",
+      "title": "Colour Palette Generator with Shades",
+      "desc": "Pick one colour and get brand shades, matching colours and CSS variables, each with its contrast on white."
+    },
+    {
+      "slug": "contrast-checker",
+      "group": "design",
+      "kind": "contrast",
+      "name": "Contrast checker",
+      "title": "Colour Contrast Checker (WCAG)",
+      "desc": "Check whether text and background colours are readable and pass WCAG AA and AAA."
+    },
+    {
+      "slug": "favicon-maker",
+      "group": "design",
+      "kind": "favicon",
+      "name": "Favicon maker",
+      "title": "Favicon Generator, ICO and App Icons",
+      "desc": "Make a favicon from letters or your logo. Get favicon.ico, phone icons and the code to add them."
+    },
+    {
+      "slug": "qr-code-maker",
+      "group": "design",
+      "kind": "qr",
+      "name": "QR code maker",
+      "title": "Free QR Code Maker, No Tracking",
+      "desc": "Make QR codes for links, text, Wi-Fi, email or phone. Download PNG or SVG. Codes never expire."
+    },
+    {
+      "slug": "json-formatter",
+      "group": "code",
+      "kind": "json",
+      "name": "JSON formatter",
+      "title": "JSON Formatter and Validator",
+      "desc": "Format, minify and check JSON, with the exact line of any error. Runs in your browser."
+    },
+    {
+      "slug": "yaml-formatter",
+      "group": "code",
+      "kind": "yaml",
+      "name": "YAML to JSON",
+      "title": "YAML to JSON and JSON to YAML Converter",
+      "desc": "Convert between YAML and JSON and catch mistakes. Runs in your browser."
+    },
+    {
+      "slug": "regex-tester",
+      "group": "code",
+      "kind": "regex",
+      "name": "Regex tester",
+      "title": "Regex Tester with Live Highlighting",
+      "desc": "Test regular expressions against your text and see every match and group as you type."
+    },
+    {
+      "slug": "jwt-decoder",
+      "group": "code",
+      "kind": "jwt",
+      "name": "JWT decoder",
+      "title": "JWT Decoder, Read Token Header and Payload",
+      "desc": "Decode a JSON Web Token to see its header, payload and expiry. Nothing leaves your browser."
+    },
+    {
+      "slug": "base64",
+      "group": "code",
+      "kind": "base64-text",
+      "name": "Base64 encode and decode",
+      "title": "Base64 Encoder and Decoder",
+      "desc": "Encode text to Base64 or decode it back, with full support for emoji and other languages."
+    },
+    {
+      "slug": "url-encoder",
+      "group": "code",
+      "kind": "url",
+      "name": "URL encoder",
+      "title": "URL Encoder and Decoder",
+      "desc": "Encode text for use in links, or decode a messy link back into plain text."
+    },
+    {
+      "slug": "image-to-base64",
+      "group": "code",
+      "kind": "image-base64",
+      "name": "Image to Base64",
+      "title": "Image to Base64 Converter and Decoder",
+      "desc": "Turn an image into a Base64 data URL, or turn Base64 back into an image. Runs in your browser."
+    },
+    {
+      "slug": "background-remover",
+      "group": "image",
+      "kind": "bg-remove",
+      "name": "Background remover",
+      "title": "Remove Background from Photos, Free and Private",
+      "desc": "Cut the background out of a photo on your own device, then keep it transparent or add white or a colour."
+    },
+    {
+      "slug": "image-to-text",
+      "group": "image",
+      "kind": "ocr-image",
+      "name": "Image to text",
+      "title": "Image to Text (OCR), Copy Text from Photos",
+      "desc": "Copy the text out of photos and screenshots, in English and Indian languages. Runs on your device."
+    },
+    {
+      "slug": "scanned-pdf-to-text",
+      "group": "pdf",
+      "kind": "ocr-pdf",
+      "name": "Scanned PDF to text",
+      "title": "Scanned PDF to Text and Word (OCR)",
+      "desc": "Turn scanned PDF pages into text you can copy, edit or save as Word. Runs on your device."
+    },
+    {
+      "slug": "video-to-gif",
+      "group": "video",
+      "kind": "video-gif",
+      "name": "Video to GIF",
+      "title": "Video to GIF Maker, Free and Private",
+      "desc": "Turn a short part of any video into a GIF. Pick the start, length and size. Runs on your device."
+    },
+    {
+      "slug": "trim-video",
+      "group": "video",
+      "kind": "video-trim",
+      "name": "Trim and compress video",
+      "title": "Trim and Compress Video Online, No Upload",
+      "desc": "Cut a video to the part you need and make it smaller, right in your browser. Nothing is uploaded."
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "_note": "Tools shown in the Tools launcher on bhanubeyond.com and the tools pages. Read by src/tools/shared/ToolsLauncher.tsx and scripts/build-blog.mjs.",
+  "allTools": {
+    "label": "See all 45+ tools",
+    "href": "/tools/"
+  },
+  "tools": [
+    {
+      "id": "resume",
+      "label": "Resume builder",
+      "href": "/tools/resume-builder/",
+      "icon": "M7 3h7l4 4v14H7z M14 3v4h4 M10 11h5 M10 14h5 M10 17h3"
+    },
+    {
+      "id": "ats",
+      "label": "ATS checker",
+      "href": "/tools/ats-checker/",
+      "icon": "M12 21a9 9 0 1 1 0-18 9 9 0 0 1 0 18z M8 12.5l2.5 2.5L16 9.5"
+    },
+    {
+      "id": "templates",
+      "label": "UI templates",
+      "href": "/tools/ui-templates/",
+      "icon": "M3 4h18v16H3z M3 9h18 M9 9v11"
+    },
+    {
+      "id": "pdf-to-word",
+      "label": "PDF to Word",
+      "href": "/tools/pdf-to-word/",
+      "icon": "M6 3h8l4 4v14H6z M14 3v4h4 M9 12l1.5 5 1.5-4 1.5 4 1.5-5"
+    },
+    {
+      "id": "merge-pdf",
+      "label": "Merge PDF",
+      "href": "/tools/merge-pdf/",
+      "icon": "M4 4h7v9H4z M13 11h7v9h-7z M11 8h4v3 M13 16H9v-3"
+    },
+    {
+      "id": "image-compressor",
+      "label": "Compress image",
+      "href": "/tools/image-compressor/",
+      "icon": "M4 5h16v14H4z M4 15l4-4 4 4 3-3 5 5 M9 9h.01"
+    },
+    {
+      "id": "salary",
+      "label": "Salary calculator",
+      "href": "/tools/salary-calculator/",
+      "icon": "M5 3h14v18H5z M8 7h8 M8 11h2 M12 11h2 M16 11h0 M8 15h2 M12 15h2 M8 18h6"
+    },
+    {
+      "id": "qr",
+      "label": "QR code maker",
+      "href": "/tools/qr-code-maker/",
+      "icon": "M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h2v2h-2z M18 14h2 M14 18h2v2 M18 18h2v2h-2"
+    },
+    {
+      "id": "pomodoro",
+      "label": "Focus timer",
+      "href": "/tools/pomodoro-timer/",
+      "icon": "M12 21a8 8 0 1 0 0-16 8 8 0 0 0 0 16z M12 9v4l2.5 2 M10 2h4"
+    }
+  ]
+}

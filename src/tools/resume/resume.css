@@ -1,0 +1,125 @@
+/* Resume builder: editor, preview and the three templates. */
+.rb-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.rb-message { font-size: 14px; color: var(--accent-dark); font-weight: 600; min-height: 1em; }
+.rb-print-tip { margin-top: 10px; }
+
+.rb-tabs { display: none; margin-top: 18px; padding: 4px; border: 1px solid var(--control); border-radius: 999px; background: var(--surface); width: fit-content; }
+.rb-tabs button { min-height: 40px; padding: 6px 22px; border: 0; border-radius: 999px; background: transparent; color: var(--ink); font-weight: 600; }
+.rb-tabs button[aria-selected="true"] { background: var(--ink); color: #fff; }
+
+.rb-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 24px; margin-top: 22px; align-items: start; }
+.rb-form { display: grid; gap: 14px; }
+.rb-preview { position: sticky; top: 80px; }
+
+.rb-panel { padding: 0; }
+.rb-panel summary { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; cursor: pointer; list-style: none; }
+.rb-panel summary::-webkit-details-marker { display: none; }
+.rb-panel summary::after { content: '+'; font-size: 22px; line-height: 1; color: var(--muted); }
+.rb-panel[open] summary::after { content: '–'; }
+.rb-panel-body { display: grid; gap: 14px; padding: 0 20px 20px; }
+
+.rb-entries { display: grid; gap: 14px; }
+.rb-entry { display: grid; gap: 12px; margin: 0; padding: 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); }
+.rb-dates { gap: 10px; }
+.rb-entry-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.rb-templates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.rb-template { position: relative; display: grid; gap: 2px; padding: 12px 14px; border: 1px solid var(--control); border-radius: 12px; background: #fff; cursor: pointer; }
+.rb-template input { position: absolute; opacity: 0; pointer-events: none; }
+.rb-template.is-active { border: 2px solid var(--accent); background: var(--accent-tint); padding: 11px 13px; }
+.rb-template:has(input:focus-visible) { outline: 3px solid var(--accent); outline-offset: 2px; }
+.rb-template-name { font-weight: 650; color: var(--ink); }
+.rb-check { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--ink); padding-top: 26px; }
+.rb-check input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); }
+
+.rb-preview-wrap { background: var(--soft); border-radius: var(--radius); padding: 14px; }
+.rb-pages { font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 10px; }
+.rb-preview-outer { position: relative; overflow: hidden; }
+.rb-preview-inner { transform-origin: top left; position: absolute; top: 0; left: 0; }
+.rb-tips { margin: 12px 0 0; padding-left: 20px; display: grid; gap: 6px; max-width: 70ch; }
+
+@media (max-width: 960px) {
+  .rb-tabs { display: flex; }
+  .rb-layout { grid-template-columns: 1fr; }
+  .rb-preview { position: static; }
+  .rb-view-edit .rb-preview { display: none; }
+  .rb-view-preview .rb-form { display: none; }
+  .rb-templates { grid-template-columns: 1fr; }
+  .rb-check { padding-top: 0; }
+}
+
+/* ---------- The paper ---------- */
+.resume-paper {
+  --rp-ink: #111827;
+  --rp-text: #1f2937;
+  --rp-muted: #4b5563;
+  --rp-accent: #1f2937;
+  --rp-rule: #d1d5db;
+  background: #fff;
+  color: var(--rp-text);
+  width: 100%;
+  min-height: 1123px;
+  padding: 56px 60px;
+  box-shadow: 0 1px 3px rgba(23, 37, 59, .12), 0 8px 24px rgba(23, 37, 59, .08);
+  font-size: 13.5px;
+  line-height: 1.45;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.rp-paper-letter { min-height: 1056px; }
+.resume-paper h1, .resume-paper h2, .resume-paper h3, .resume-paper p, .resume-paper ul { margin: 0; }
+.rp-name { color: var(--rp-ink); font-size: 30px; line-height: 1.15; font-weight: 700; letter-spacing: -.01em; }
+.rp-headline { margin-top: 2px; font-size: 15px; color: var(--rp-muted); }
+.rp-contact { display: flex; flex-wrap: wrap; gap: 2px 0; margin-top: 8px; font-size: 12.5px; color: var(--rp-text); }
+.rp-sep { color: #9ca3af; white-space: pre; padding-inline: 4px; }
+.rp-placeholder { margin-top: 28px; color: var(--rp-muted); font-style: italic; }
+.rp-section { margin-top: 18px; }
+.rp-heading { font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--rp-accent); padding-bottom: 4px; border-bottom: 1px solid var(--rp-rule); margin-bottom: 8px; }
+.rp-entry { break-inside: avoid; }
+.rp-entry + .rp-entry { margin-top: 10px; }
+.rp-entry-head { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.rp-entry-title { font-size: 14px; font-weight: 700; color: var(--rp-ink); }
+.rp-entry-sub { color: var(--rp-muted); }
+.rp-entry-dates { flex: none; font-size: 12.5px; color: var(--rp-muted); white-space: nowrap; }
+.rp-entry-line { margin-top: 2px; }
+.rp-bullets { margin-top: 4px !important; padding-left: 18px; }
+.rp-bullets li + li { margin-top: 2px; }
+.rp-skills { list-style: none; padding: 0; display: grid; gap: 3px; }
+.rp-skills strong { color: var(--rp-ink); }
+
+/* Classic: serif, centred header */
+.rp-classic { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'Noto Serif', serif; font-size: 14px; }
+.rp-classic .rp-header { text-align: center; }
+.rp-classic .rp-contact { justify-content: center; }
+.rp-classic .rp-heading { letter-spacing: .1em; font-size: 13px; border-bottom-color: #9ca3af; }
+
+/* Modern: sans serif with a green accent */
+.rp-modern { --rp-accent: #2f5d46; --rp-rule: #c9d6c3; font-family: Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+.rp-modern .rp-name { color: #17253b; }
+.rp-modern .rp-headline { color: #2f5d46; font-weight: 600; }
+.rp-modern .rp-heading { border-bottom-width: 2px; }
+
+/* Compact: tighter to fit one page */
+.rp-compact { font-family: Inter, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 12.5px; line-height: 1.38; padding: 40px 44px; }
+.rp-compact .rp-name { font-size: 24px; }
+.rp-compact .rp-header { display: grid; grid-template-columns: auto 1fr; column-gap: 16px; align-items: baseline; }
+.rp-compact .rp-contact { grid-column: 1 / -1; margin-top: 4px; }
+.rp-compact .rp-section { margin-top: 12px; }
+.rp-compact .rp-heading { margin-bottom: 5px; padding-bottom: 2px; font-size: 12px; }
+.rp-compact .rp-entry + .rp-entry { margin-top: 7px; }
+.rp-compact .rp-entry-title { font-size: 13px; }
+
+/* ---------- Printing ---------- */
+@media print {
+  html, body { background: #fff !important; margin: 0; }
+  .no-print, .skip-link { display: none !important; }
+  .wrap { width: auto; margin: 0; }
+  .rb-layout { display: block; margin: 0; }
+  .rb-preview, .rb-view-edit .rb-preview { display: block !important; position: static; }
+  .rb-preview-wrap { background: none; padding: 0; border-radius: 0; }
+  .rb-preview-outer { height: auto !important; overflow: visible; }
+  .rb-preview-inner { position: static; transform: none !important; width: auto !important; }
+  .resume-paper { box-shadow: none; min-height: 0; width: 100%; }
+  .t-footer, .t-header { display: none !important; }
+  .t-section { display: none; }
+}
