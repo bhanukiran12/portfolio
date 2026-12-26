@@ -1,0 +1,43 @@
+{
+  "id": "sql-data-engineering",
+  "order": 10,
+  "title": "SQL and data engineering",
+  "shortTitle": "SQL and data eng.",
+  "icon": "M12 4c4.4 0 8 1.3 8 3s-3.6 3-8 3-8-1.3-8-3 3.6-3 8-3z M4 7v10c0 1.7 3.6 3 8 3s8-1.3 8-3V7 M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3",
+  "short": "From your first SELECT to the pipelines behind every dashboard: SQL, data modelling, batch and streaming, Spark, Airflow and dbt, with how Netflix, Uber and Airbnb move data.",
+  "description": "SQL is the most asked-for data skill, and data engineering is one of the fastest-growing roles. Learn to query and model data well, then build the pipelines that collect, clean and deliver it at scale.",
+  "audience": "Anyone who works with data: students, analysts moving into engineering, and backend developers who want to own their data pipelines.",
+  "why": "Python and SQL are the two skills mentioned most in Indian tech job postings, and data engineering's share of postings nearly doubled between July and October 2026 (PrepNPlaced, Oct 2026).",
+  "facts": ["SQL you can run", "Pipeline diagrams"],
+  "levels": [
+    {
+      "level": "beginner",
+      "title": "SQL",
+      "lessons": [
+        { "slug": "sql-basics", "title": "SQL basics: SELECT, WHERE, GROUP BY", "summary": "Ask questions of a table, filter, sort and summarise." },
+        { "slug": "joins", "title": "Joins", "summary": "Inner, left and anti joins, and how to avoid counting rows twice." },
+        { "slug": "window-functions", "title": "Window functions", "summary": "Running totals, ranks and comparisons with the previous row." }
+      ]
+    },
+    {
+      "level": "intermediate",
+      "title": "Modelling and pipelines",
+      "lessons": [
+        { "slug": "data-modelling", "title": "Data modelling", "summary": "Normalisation for apps, star schemas for analytics." },
+        { "slug": "etl-and-elt", "title": "ETL and ELT pipelines", "summary": "Extract, load and transform, and why most teams now load first." },
+        { "slug": "orchestration", "title": "Orchestration with Airflow", "summary": "Schedules, dependencies and retries for data jobs." },
+        { "slug": "dbt", "title": "Transformations with dbt", "summary": "SQL models with tests and documentation, in version control." }
+      ]
+    },
+    {
+      "level": "advanced",
+      "title": "Data at scale",
+      "lessons": [
+        { "slug": "spark", "title": "Distributed processing with Spark", "summary": "From MapReduce to Spark: splitting work across many machines." },
+        { "slug": "streaming", "title": "Streaming with Kafka", "summary": "Events as they happen, and processing them in near real time." },
+        { "slug": "lakehouse", "title": "Data lakes, warehouses and the lakehouse", "summary": "S3, Snowflake, BigQuery, Databricks and open table formats." },
+        { "slug": "data-quality", "title": "Data quality and governance", "summary": "Tests, freshness checks, lineage and access control for data." }
+      ]
+    }
+  ]
+}

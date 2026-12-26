@@ -1,0 +1,43 @@
+{
+  "id": "operating-systems",
+  "order": 6,
+  "title": "Operating systems",
+  "shortTitle": "Operating systems",
+  "icon": "M3 5h18v12H3z M8 21h8 M12 17v4 M7 9h4 M7 12h7",
+  "short": "What happens under every program: processes and threads, scheduling, memory and virtual memory, files, concurrency and containers, with Linux, Android and Chrome as examples.",
+  "description": "The operating system shares one computer between many programs and keeps them from breaking each other. This course goes from what a process is to how Linux schedules thousands of threads, how virtual memory works, and why containers are just clever use of the kernel.",
+  "audience": "Students preparing for placements (OS is a core interview subject in India) and developers who want to understand performance and concurrency bugs.",
+  "why": "Operating systems is one of the core CS subjects asked in campus placements and in backend and systems interviews.",
+  "facts": ["Linux examples", "Interview topics marked"],
+  "levels": [
+    {
+      "level": "beginner",
+      "title": "Programs and the kernel",
+      "lessons": [
+        { "slug": "processes-and-threads", "title": "Processes and threads", "summary": "What a running program is, what threads share, and why Chrome uses many processes." },
+        { "slug": "system-calls", "title": "The kernel and system calls", "summary": "User mode, kernel mode, and how a program asks the OS for anything." },
+        { "slug": "scheduling", "title": "CPU scheduling", "summary": "FCFS, round robin, priorities, and how Linux shares the CPU fairly." },
+        { "slug": "memory-basics", "title": "Memory basics", "summary": "Stack and heap, allocation, and what a segmentation fault means." }
+      ]
+    },
+    {
+      "level": "intermediate",
+      "title": "Sharing safely",
+      "lessons": [
+        { "slug": "virtual-memory", "title": "Virtual memory and paging", "summary": "Pages, page tables, the TLB, and why every program thinks it owns all memory." },
+        { "slug": "concurrency", "title": "Concurrency: race conditions and locks", "summary": "Mutexes, semaphores and the classic producer-consumer problem." },
+        { "slug": "deadlocks", "title": "Deadlocks", "summary": "The four conditions, and how to prevent or detect them." },
+        { "slug": "file-systems", "title": "File systems", "summary": "Inodes, directories, journaling, and what fsync really promises." }
+      ]
+    },
+    {
+      "level": "advanced",
+      "title": "Modern systems",
+      "lessons": [
+        { "slug": "io-and-async", "title": "I/O, interrupts and async servers", "summary": "Blocking versus non-blocking I/O, epoll and io_uring, and why Node.js uses one thread." },
+        { "slug": "containers-and-vms", "title": "Containers and virtual machines", "summary": "Namespaces and cgroups versus hypervisors, and what Docker really does." },
+        { "slug": "mobile-os", "title": "Mobile operating systems", "summary": "How Android and iOS kill background apps to save battery and memory." }
+      ]
+    }
+  ]
+}

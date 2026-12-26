@@ -1,0 +1,43 @@
+{
+  "id": "cybersecurity",
+  "order": 9,
+  "title": "Cybersecurity and AI security",
+  "shortTitle": "Cybersecurity",
+  "icon": "M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z M9 12l2 2 4-4",
+  "short": "Defend apps, accounts and cloud systems, and secure the new attack surface of AI: prompt injection, data leaks, and using AI to find threats. Defensive and hands-on.",
+  "description": "Learn how attacks work so you can stop them: the core ideas, the web's most common weaknesses, identity and cloud security, then the AI part, both how AI helps defenders and how to protect apps built on LLMs. Everything here is defensive; practise only on systems you own or labs built for it.",
+  "audience": "Developers who want to build safer software, students considering security careers, and anyone shipping an AI feature.",
+  "why": "Every company that ships software needs people who can build it securely, and AI apps add new risks that OWASP now tracks in its own Top 10 for LLM applications.",
+  "facts": ["Defensive only", "OWASP and NIST based"],
+  "levels": [
+    {
+      "level": "beginner",
+      "title": "Security thinking",
+      "lessons": [
+        { "slug": "security-basics", "title": "Security basics: CIA, threats and defence in depth", "summary": "What we protect, who attacks and why, and layers of defence." },
+        { "slug": "passwords-and-mfa", "title": "Passwords, hashing and MFA", "summary": "Why sites store hashes, how passkeys work, and phishing-resistant sign-in." },
+        { "slug": "phishing-and-social-engineering", "title": "Phishing and social engineering", "summary": "How people are tricked, and the checks that stop it." }
+      ]
+    },
+    {
+      "level": "intermediate",
+      "title": "Securing apps and cloud",
+      "lessons": [
+        { "slug": "owasp-top-10", "title": "The OWASP Top 10 for web apps", "summary": "Broken access control, injection and the other most common web weaknesses, and their fixes." },
+        { "slug": "secure-coding", "title": "Secure coding habits", "summary": "Input validation, parameterised queries, secrets management and dependency updates." },
+        { "slug": "cloud-and-identity-security", "title": "Cloud and identity security", "summary": "Least privilege, logging and the misconfigurations behind most cloud breaches." },
+        { "slug": "incident-response", "title": "Detection and incident response", "summary": "Logs, alerts, and what to do in the first hour of an incident." }
+      ]
+    },
+    {
+      "level": "advanced",
+      "title": "AI and security",
+      "lessons": [
+        { "slug": "securing-llm-apps", "title": "Securing LLM apps: prompt injection and more", "summary": "The OWASP Top 10 for LLM apps, with defences for each." },
+        { "slug": "ai-for-defenders", "title": "AI for defenders", "summary": "Spam and malware detection, anomaly detection, and AI agents that find bugs." },
+        { "slug": "attacks-on-ml-models", "title": "Attacks on machine learning models", "summary": "Poisoning, evasion and model theft, mapped with MITRE ATLAS." },
+        { "slug": "zero-trust", "title": "Zero trust and Google's BeyondCorp", "summary": "Trust no network, check every request, as Google described in its BeyondCorp papers." }
+      ]
+    }
+  ]
+}
